@@ -1,0 +1,74 @@
+{
+  "experiment": "exp21_porous_film_hysteresis",
+  "quick": false,
+  "J": 1.0,
+  "r": 0.3,
+  "Tc_used": 1.3046,
+  "Tc_source": "exp10 T_c(fit), r=0.3",
+  "T_over_Tc": [
+    0.5,
+    0.7,
+    0.85,
+    1.0,
+    1.2,
+    1.5
+  ],
+  "T_values": [
+    0.6523,
+    0.9132199999999999,
+    1.10891,
+    1.3046,
+    1.56552,
+    1.9569
+  ],
+  "B_max": 3.0,
+  "dB": 0.05,
+  "field_steps_per_branch": 121,
+  "L_values": [
+    64,
+    128,
+    256
+  ],
+  "sweeps_per_step": [
+    1,
+    4,
+    16,
+    64,
+    256,
+    1024,
+    4096
+  ],
+  "n_replicas": 12,
+  "MASTER_SEED": 20261124,
+  "seed_layout": {
+    "L_LAYOUT": [
+      16,
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "RATE_LAYOUT": [
+      1,
+      4,
+      16,
+      64,
+      256,
+      1024,
+      4096,
+      16384
+    ],
+    "REP_LAYOUT": 64,
+    "rule": "SeedSequence(MASTER_SEED).spawn(2) -> [geom_root, mc_root]; geom seed = geom_root.spawn(len(L_LAYOUT)*REP_LAYOUT)[iL*REP_LAYOUT+rep]; mc seed = mc_root.spawn(len(L_LAYOUT)*len(RATE_LAYOUT)*REP_LAYOUT)[(iL*len(RATE_LAYOUT)+irate)*REP_LAYOUT+rep]"
+  },
+  "geometry": "ballistic deposition, n_layers = round(r*L), each layer = L attempts, rule h[i]=max(h[i]+1,h[i-1],h[i+1]) (exp5-exp10 deposition_multilayer.py)",
+  "interactions": "NNN (8-neighbour king move), J=1, voids carry no spin",
+  "boundary_conditions": "periodic x, open y",
+  "dynamics": "single-spin Metropolis, 4-colour (row%2,col%2) vectorised, colour order reshuffled every sweep; temperatures of one replica stacked as independent chains",
+  "protocol": "start all -1 at -B_max; B: -B_max -> +B_max -> -B_max in steps dB; sweeps_per_step sweeps per field step, state carried over, M recorded after the last sweep of each step (exp8 protocol)",
+  "magnetisation": "per occupied spin",
+  "observables": "area = shoelace area of (B,M) loop; Hc_up/Hc_down = first zero crossing of M on up/down branch (linear interpolation); Mr_up/Mr_down = M at B=0 on each branch; Hc=(Hc_up-Hc_down)/2; Mr=(Mr_down-Mr_up)/2; closure_top = |M_up(B_max)-M_down(B_max)|; giant_frac = largest connected NNN cluster / N",
+  "replica_convention": "replica = independent deposition geometry, shared by all T and rates",
+  "workers": 3
+}

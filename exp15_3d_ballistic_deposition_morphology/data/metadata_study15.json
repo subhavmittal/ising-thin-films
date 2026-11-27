@@ -1,0 +1,18 @@
+{
+  "L_VALUES": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "T_MAX": 4000,
+  "N_REPLICAS": 15,
+  "N_CHECKPOINTS": 70,
+  "MASTER_SEED": 20260820,
+  "alpha_lit": 0.38,
+  "beta_lit": 0.24,
+  "z_lit": 1.5833333333333335,
+  "purpose": "Experiment 15 (3D Step 2): 2+1D KPZ growth-morphology validation for the 3D ballistic-deposition rule, before combining with Ising physics (Step 3). BD vs. RD control, direct generalization of exp3.",
+  "lateral_sticking_rule": "h[x,z] = max(h[x,z]+1, h[x+-1,z], h[x,z+-1]) (4-neighbor von Neumann lateral neighborhood, periodic in both lateral directions)"
+}

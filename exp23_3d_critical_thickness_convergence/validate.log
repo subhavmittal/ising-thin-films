@@ -1,0 +1,24 @@
+V1 identical to exp18 at integer theta (7 cases) and prefix property: PASS
+   theta=1: mean_height 1.352, giant fraction 0.1737
+   theta=2: mean_height 3.510, giant fraction 0.9260
+   theta=3: mean_height 6.145, giant fraction 0.9688
+   theta=4: mean_height 9.058, giant fraction 0.9793
+   theta=6: mean_height 15.111, giant fraction 0.9879
+V2 exp18 geometries replayed: max |d mean_height| = 0.0e+00, max |d giant_fraction| = 0.0e+00 -> PASS
+V3 bond list == exp18 box graph (15 films; energy + components): PASS
+   geometry: L=4, theta=1.125, N=18, bonds=21, components=1, giant fraction=1.000
+   T=0.5: abs_m 0.9871/0.9874 (z=-1.6), chi 0.1023/0.1005 (z=+0.7), e -1.1569/-1.1571 (z=+1.6), C 0.0900/0.0889 (z=+0.8)
+   T=1.0: abs_m 0.8062/0.8051 (z=+1.6), chi 1.0261/1.0340 (z=-1.3), e -1.0198/-1.0191 (z=-1.4), C 0.4612/0.4635 (z=-0.9)
+   T=1.5: abs_m 0.5451/0.5449 (z=+0.1), chi 1.0081/1.0093 (z=-0.3), e -0.7710/-0.7710 (z=-0.0), C 0.4543/0.4544 (z=-0.1)
+   T=3.0: abs_m 0.2990/0.3004 (z=-2.8), chi 0.2782/0.2805 (z=-2.6), e -0.3892/-0.3906 (z=+1.9), C 0.1306/0.1311 (z=-1.2)
+   exp18 box sw_sweep, T=1.0: <|m|> 0.8036 vs exact 0.8051 (z=-2.5)
+V4 exact enumeration (max |z| = 2.92 over 4 T x 6 observables): PASS
+   theta=1 T=0.2050: chi 97.52 vs exp18 96.96 (z=+0.06); <|m|> 0.2176 vs 0.2179 (z=-0.01)
+   theta=1 T=0.6250: chi 20.93 vs exp18 20.77 (z=+0.11); <|m|> 0.1573 vs 0.1571 (z=+0.03)
+   theta=2 T=0.6250: chi 43.10 vs exp18 41.89 (z=+0.10); <|m|> 0.7658 vs 0.7673 (z=-0.06)
+   theta=2 T=0.7825: chi 90.46 vs exp18 90.01 (z=+0.04); <|m|> 0.5164 vs 0.5152 (z=+0.03)
+   theta=4 T=0.9925: chi 41.82 vs exp18 39.75 (z=+0.28); <|m|> 0.6115 vs 0.6117 (z=-0.01)
+   theta=4 T=1.0975: chi 81.42 vs exp18 82.87 (z=-0.25); <|m|> 0.3673 vs 0.3681 (z=-0.03)
+   theta=6 T=1.2025: chi 78.82 vs exp18 80.49 (z=-0.27); <|m|> 0.2483 vs 0.2476 (z=+0.03)
+V5 exp18 MC reproduced on identical geometries (max |z| = 0.28, rms z = 0.13, n = 14): PASS
+Done. all_passed=True (511s) -> data/validation.json

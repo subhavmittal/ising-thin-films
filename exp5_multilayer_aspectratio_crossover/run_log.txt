@@ -1,0 +1,15 @@
+Recording burn-in diagnostic (L=128, r=2, T=0.2, worst case)...
+Saved burn-in trace (L=128, r=2.0, T=0.2, N=32768 particles) to /Users/sm16/Desktop/MS/Ising/exp5_multilayer_aspectratio_crossover/data/burnin_trace.csv
+[200/2400] r=0.125 L=32 rep=1 T=6.621 elapsed=47s eta=519s
+[400/2400] r=0.125 L=64 rep=3 T=3.241 elapsed=107s eta=535s
+[600/2400] r=0.125 L=128 rep=4 T=10.000 elapsed=227s eta=680s
+[800/2400] r=0.5 L=32 rep=1 T=6.621 elapsed=281s eta=562s
+[1000/2400] r=0.5 L=64 rep=3 T=3.241 elapsed=383s eta=537s
+[1200/2400] r=0.5 L=128 rep=4 T=10.000 elapsed=707s eta=707s
+[1400/2400] r=1 L=32 rep=1 T=6.621 elapsed=771s eta=551s
+[1600/2400] r=1 L=64 rep=3 T=3.241 elapsed=2802s eta=1401s
+[1800/2400] r=1 L=128 rep=4 T=10.000 elapsed=6821s eta=2274s
+[2000/2400] r=2 L=32 rep=1 T=6.621 elapsed=6910s eta=1382s
+[2200/2400] r=2 L=64 rep=3 T=3.241 elapsed=7194s eta=654s
+[2400/2400] r=2 L=128 rep=4 T=10.000 elapsed=8399s eta=0s
+Done. Raw results written to /Users/sm16/Desktop/MS/Ising/exp5_multilayer_aspectratio_crossover/data/raw_results.csv

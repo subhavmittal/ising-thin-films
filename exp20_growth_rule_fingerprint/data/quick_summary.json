@@ -1,0 +1,134 @@
+{
+  "primary_separation_vs_BD": {
+    "16": {
+      "BDSTICK 0.5": {
+        "max_z": 1.0346525977971568,
+        "median_rel_diff": 0.47095548008954424
+      },
+      "BDSTICK 0.2": {
+        "max_z": 1.005643189269445,
+        "median_rel_diff": 0.13470661278541293
+      },
+      "MIX 0.5": {
+        "max_z": 0.5923669479028101,
+        "median_rel_diff": 0.10205097886306846
+      },
+      "RAND 4": {
+        "max_z": 1.3489457509667337,
+        "median_rel_diff": 0.6163727136584047
+      }
+    },
+    "32": {
+      "BDSTICK 0.5": {
+        "max_z": 3.0922320286138416,
+        "median_rel_diff": 0.36913480617526684
+      },
+      "BDSTICK 0.2": {
+        "max_z": 1.0961906681551532,
+        "median_rel_diff": 0.4070905114056172
+      },
+      "MIX 0.5": {
+        "max_z": 2.9032583977351707,
+        "median_rel_diff": 0.9102830813842797
+      },
+      "RAND 4": {
+        "max_z": 2.8645134910370262,
+        "median_rel_diff": 0.36805564552579173
+      }
+    }
+  },
+  "universality_rescale_onto_BD": {
+    "BD": {
+      "b": 0.99,
+      "rms_log_residual": 0.3809872815170424
+    },
+    "BDSTICK 0.5": {
+      "b": 0.91,
+      "rms_log_residual": 2.846155281757711
+    },
+    "BDSTICK 0.2": {
+      "b": 0.9,
+      "rms_log_residual": 5.9271135426026715
+    },
+    "MIX 0.5": {
+      "b": 0.9199999999999999,
+      "rms_log_residual": 1.9695340016767588
+    },
+    "RAND 4": {
+      "b": 1.0,
+      "rms_log_residual": null
+    }
+  },
+  "S_prime_peak": {
+    "BD": {
+      "16": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.45703125,
+        "density": 0.7528297452257341
+      },
+      "32": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.2109375,
+        "density": 0.7234539671881149
+      }
+    },
+    "BDSTICK 0.5": {
+      "16": {
+        "theta_star": 0.5,
+        "at_grid_edge": true,
+        "P": 0.3151041666666667,
+        "density": 0.9674150934166645
+      },
+      "32": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.6038411458333334,
+        "density": 0.8484500423411024
+      }
+    },
+    "BDSTICK 0.2": {
+      "16": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.7799479166666666,
+        "density": 0.9505153965150038
+      },
+      "32": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.6715494791666666,
+        "density": 0.9313817670728417
+      }
+    },
+    "MIX 0.5": {
+      "16": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.66015625,
+        "density": 0.8983347179684303
+      },
+      "32": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.51171875,
+        "density": 0.8760811665994738
+      }
+    },
+    "RAND 4": {
+      "16": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.10297272892542862,
+        "density": 0.5078861612727636
+      },
+      "32": {
+        "theta_star": 1.5,
+        "at_grid_edge": false,
+        "P": 0.6042314669933243,
+        "density": 0.5836130106501076
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "T_STAR_COARSE": {
+    "0.125,128": 2.0822,
+    "0.125,256": 2.169,
+    "0.125,512": 2.2189,
+    "0.2,128": 2.1824,
+    "0.2,256": 2.2225,
+    "0.2,512": 2.2447,
+    "0.3,128": 2.2246,
+    "0.3,256": 2.2483,
+    "0.3,512": 2.2636,
+    "0.5,128": 2.2631,
+    "0.5,256": 2.2668,
+    "0.5,512": 2.2654
+  },
+  "WINDOW_HALF": 0.04,
+  "N_FINE": 81,
+  "N_REPLICAS": 30,
+  "MASTER_SEED": 20260810,
+  "purpose": "Fine per-(r,L) T grid refinement around each combo's coarse peak estimate, to fix severe under-resolution of the susceptibility peak in the original 40-point run."
+}

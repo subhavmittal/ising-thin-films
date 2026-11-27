@@ -1,0 +1,61 @@
+
+=== r=0.125 extended check (L=[128, 256, 512], 30 replicas each) ===
+  susceptibility: chi_max ~ L^1.5060, T_c(fit)=1.3327
+    L= 128: peak T*=0.984, chi_max=122.37
+    L= 256: peak T*=1.212, chi_max=348.20
+    L= 512: peak T*=1.219, chi_max=987.17
+  growth check: chi_max~L^1.5086 (L<=256) vs L^1.5060 (L<=512), delta=-0.0026
+=== Per-r bulk observables + peak scaling (L=16..128, consistent range) ===
+
+--- r=0.125 ---
+  specific heat: C_max ~ L^0.1013
+  susceptibility: chi_max ~ L^1.5890, T_c(fit)=0.8145  [ALL L EDGE -- no interior peak found anywhere, not a real transition]
+
+--- r=0.2 ---
+  specific heat: C_max ~ L^0.0820
+  susceptibility: chi_max ~ L^1.1080, T_c(fit)=1.3892  [some L edge -- fit uses only the non-edge L values]
+
+--- r=0.25 ---
+  specific heat: C_max ~ L^0.0647
+  susceptibility: chi_max ~ L^0.8056, T_c(fit)=1.8268  [some L edge -- fit uses only the non-edge L values]
+
+--- r=0.3 ---
+  specific heat: C_max ~ L^0.0454
+  susceptibility: chi_max ~ L^1.4511, T_c(fit)=1.0519  [some L edge -- fit uses only the non-edge L values]
+
+--- r=0.5 ---
+  specific heat: C_max ~ L^0.0257
+  susceptibility: chi_max ~ L^1.2219, T_c(fit)=1.1612  [some L edge -- fit uses only the non-edge L values]
+
+--- r=1 ---
+  specific heat: C_max ~ L^0.0477
+  susceptibility: chi_max ~ L^1.7225, T_c(fit)=1.2431
+
+--- r=2 ---
+  specific heat: C_max ~ L^0.0071
+  susceptibility: chi_max ~ L^1.5402, T_c(fit)=1.1713
+
+=== Refined crossover summary (peak-height growth exponent vs r) ===
+  r= 0.125  C_max~L^+0.1013  chi_max~L^+1.5890 [NO INTERIOR PEAK AT ANY L]
+  r= 0.200  C_max~L^+0.0820  chi_max~L^+1.1080
+  r= 0.250  C_max~L^+0.0647  chi_max~L^+0.8056
+  r= 0.300  C_max~L^+0.0454  chi_max~L^+1.4511
+  r= 0.500  C_max~L^+0.0257  chi_max~L^+1.2219
+  r= 1.000  C_max~L^+0.0477  chi_max~L^+1.7225
+  r= 2.000  C_max~L^+0.0071  chi_max~L^+1.5402
+
+=== L=256 saturation check (r=0.5,1,2) ===
+  r=0.5: chi_max~L^1.2219 (L<=128) vs L^1.5471 (L<=256), delta=+0.3251
+  r=1: chi_max~L^1.7225 (L<=128) vs L^1.6931 (L<=256), delta=-0.0294
+  r=2: chi_max~L^1.5402 (L<=128) vs L^1.5207 (L<=256), delta=-0.0195
+
+=== Data collapse (fitted exponents, r's with a genuine interior chi peak) ===
+  r=0.125: skipped (no interior susceptibility peak at any L)
+  r=0.2: T_c=1.3892  1/nu=1.0000  gamma/nu=1.1080  beta/nu=0.0355  (exponents fit on L=[64, 128] (excluded L=[16, 32] as edge), plotted L=[16, 32, 64, 128])
+  r=0.25: T_c=1.8268  1/nu=1.0000  gamma/nu=0.8056  beta/nu=0.4492  (exponents fit on L=[64, 128] (excluded L=[16, 32] as edge), plotted L=[16, 32, 64, 128])
+  r=0.3: T_c=1.0519  1/nu=1.0000  gamma/nu=1.4511  beta/nu=0.1104  (exponents fit on L=[64, 128] (excluded L=[16, 32] as edge), plotted L=[16, 32, 64, 128])
+  r=0.5: T_c=1.1612  1/nu=0.6295  gamma/nu=1.2219  beta/nu=0.0030  (exponents fit on L=[32, 64, 128] (excluded L=[16] as edge), plotted L=[16, 32, 64, 128, 256])
+  r=1: T_c=1.2431  1/nu=0.9960  gamma/nu=1.7225  beta/nu=0.0407  (exponents fit on L=[16, 32, 64, 128], plotted L=[16, 32, 64, 128, 256])
+  r=2: T_c=1.1713  1/nu=0.2351  gamma/nu=1.5402  beta/nu=0.0011  (exponents fit on L=[16, 32, 64, 128], plotted L=[16, 32, 64, 128, 256])
+
+All figures written to /Users/sm16/Desktop/MS/Ising/exp6_crossover_refinement_and_collapse/figures

@@ -1,0 +1,25 @@
+[12/288] elapsed=143s
+[24/288] elapsed=292s
+[36/288] elapsed=336s
+[48/288] elapsed=381s
+[60/288] elapsed=415s
+[72/288] elapsed=448s
+[84/288] elapsed=463s
+[96/288] elapsed=478s
+[108/288] elapsed=488s
+[120/288] elapsed=497s
+[132/288] elapsed=500s
+[144/288] elapsed=503s
+[156/288] elapsed=506s
+[168/288] elapsed=510s
+[180/288] elapsed=511s
+[192/288] elapsed=511s
+[204/288] elapsed=512s
+[216/288] elapsed=513s
+[228/288] elapsed=513s
+[240/288] elapsed=513s
+[252/288] elapsed=513s
+[264/288] elapsed=513s
+[276/288] elapsed=513s
+[288/288] elapsed=513s
+Done. clean reference written to /Users/sm16/Desktop/MS/Ising/exp21_porous_film_hysteresis/data/clean_reference_loops.csv (master seed 20261126) in 514s

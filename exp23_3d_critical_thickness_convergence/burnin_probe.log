@@ -1,0 +1,58 @@
+[1/40] L96_th6.0_T0.8 rep=0 tau(|m|)=1.16 tau(e)=1.32 17.54 ms/sweep
+[2/40] L96_th6.0_T0.8 rep=1 tau(|m|)=1.23 tau(e)=1.84 17.41 ms/sweep
+[3/40] L96_th6.0_T0.8 rep=2 tau(|m|)=1.73 tau(e)=1.59 17.56 ms/sweep
+[4/40] L96_th6.0_T0.8 rep=3 tau(|m|)=1.33 tau(e)=1.41 15.04 ms/sweep
+[5/40] L96_th6.0_T0.8 rep=4 tau(|m|)=1.21 tau(e)=1.37 15.05 ms/sweep
+[6/40] L96_th6.0_T0.8 rep=5 tau(|m|)=1.06 tau(e)=1.37 15.10 ms/sweep
+[7/40] L96_th6.0_T0.8 rep=6 tau(|m|)=1.10 tau(e)=1.58 11.84 ms/sweep
+[8/40] L96_th6.0_T0.8 rep=7 tau(|m|)=1.56 tau(e)=1.59 11.75 ms/sweep
+[9/40] L96_th6.0_T1.2 rep=0 tau(|m|)=0.88 tau(e)=1.66 11.40 ms/sweep
+[10/40] L96_th6.0_T1.2 rep=1 tau(|m|)=0.73 tau(e)=2.11 9.92 ms/sweep
+[11/40] L96_th6.0_T1.2 rep=2 tau(|m|)=0.82 tau(e)=1.80 9.85 ms/sweep
+[12/40] L96_th6.0_T1.2 rep=3 tau(|m|)=0.93 tau(e)=1.78 9.85 ms/sweep
+[13/40] L96_th6.0_T1.2 rep=4 tau(|m|)=0.67 tau(e)=1.64 8.40 ms/sweep
+[14/40] L96_th6.0_T1.2 rep=5 tau(|m|)=1.25 tau(e)=1.82 8.44 ms/sweep
+[15/40] L96_th6.0_T1.2 rep=6 tau(|m|)=0.59 tau(e)=1.53 8.39 ms/sweep
+[16/40] L96_th6.0_T1.2 rep=7 tau(|m|)=0.55 tau(e)=1.74 9.00 ms/sweep
+[17/40] L96_th1.8_T0.2 rep=0 tau(|m|)=0.47 tau(e)=1.42 2.66 ms/sweep
+[18/40] L96_th1.8_T0.2 rep=1 tau(|m|)=0.53 tau(e)=1.54 2.74 ms/sweep
+[19/40] L96_th1.8_T0.2 rep=2 tau(|m|)=0.56 tau(e)=1.58 3.12 ms/sweep
+[20/40] L96_th1.8_T0.2 rep=3 tau(|m|)=0.51 tau(e)=1.60 3.17 ms/sweep
+[21/40] L96_th1.8_T0.2 rep=4 tau(|m|)=0.45 tau(e)=1.57 2.71 ms/sweep
+[22/40] L96_th1.8_T0.2 rep=5 tau(|m|)=0.49 tau(e)=1.52 2.67 ms/sweep
+[23/40] L96_th1.8_T0.2 rep=6 tau(|m|)=0.47 tau(e)=2.28 2.38 ms/sweep
+[24/40] L96_th1.8_T0.2 rep=7 tau(|m|)=0.56 tau(e)=1.31 2.39 ms/sweep
+[25/40] L96_th1.8_T0.6 rep=0 tau(|m|)=0.99 tau(e)=1.49 2.43 ms/sweep
+[26/40] L96_th1.8_T0.6 rep=1 tau(|m|)=1.69 tau(e)=1.30 2.90 ms/sweep
+[27/40] L96_th1.8_T0.6 rep=2 tau(|m|)=1.54 tau(e)=1.27 2.90 ms/sweep
+[28/40] L96_th1.8_T0.6 rep=3 tau(|m|)=1.10 tau(e)=1.72 3.08 ms/sweep
+[29/40] L96_th1.8_T0.6 rep=4 tau(|m|)=1.22 tau(e)=1.39 5.13 ms/sweep
+[30/40] L96_th1.8_T0.6 rep=5 tau(|m|)=1.95 tau(e)=1.55 5.02 ms/sweep
+[31/40] L96_th1.8_T0.6 rep=6 tau(|m|)=1.53 tau(e)=1.41 5.09 ms/sweep
+[32/40] L96_th1.8_T0.6 rep=7 tau(|m|)=1.54 tau(e)=1.71 4.76 ms/sweep
+[33/40] L96_th1.6_T0.4 rep=0 tau(|m|)=0.95 tau(e)=1.47 4.28 ms/sweep
+[34/40] L96_th1.6_T0.4 rep=1 tau(|m|)=1.27 tau(e)=1.29 4.23 ms/sweep
+[35/40] L96_th1.6_T0.4 rep=2 tau(|m|)=0.45 tau(e)=1.33 4.00 ms/sweep
+[36/40] L96_th1.6_T0.4 rep=3 tau(|m|)=1.31 tau(e)=1.40 4.12 ms/sweep
+[37/40] L96_th1.6_T0.4 rep=4 tau(|m|)=1.25 tau(e)=1.76 4.11 ms/sweep
+[38/40] L96_th1.6_T0.4 rep=5 tau(|m|)=0.63 tau(e)=1.30 4.16 ms/sweep
+[39/40] L96_th1.6_T0.4 rep=6 tau(|m|)=1.37 tau(e)=1.37 4.21 ms/sweep
+[40/40] L96_th1.6_T0.4 rep=7 tau(|m|)=0.84 tau(e)=1.48 4.17 ms/sweep
+L96_th6.0_T0.8: N=55296 burn-in |m| 33, e 29 sweeps; tau_int |m| 1.30, e 1.51; 15.16 ms/sweep
+L96_th6.0_T1.2: N=55296 burn-in |m| 1496, e 29 sweeps; tau_int |m| 0.80, e 1.76; 9.41 ms/sweep
+L96_th1.8_T0.2: N=16589 burn-in |m| 30, e 28 sweeps; tau_int |m| 0.50, e 1.60; 2.73 ms/sweep
+L96_th1.8_T0.6: N=16589 burn-in |m| 27, e 27 sweeps; tau_int |m| 1.44, e 1.48; 3.91 ms/sweep
+L96_th1.6_T0.4: N=14746 burn-in |m| 26, e 28 sweeps; tau_int |m| 1.01, e 1.42; 4.16 ms/sweep
+Done. burn-in probe written.
+L96_th6.0_T0.8: N=55296 burn-in |m| 600, e 10 sweeps; tau_int |m| 1.30, e 1.51; 15.16 ms/sweep
+L96_th6.0_T1.2: N=55296 burn-in |m| 10, e 1480 sweeps; tau_int |m| 0.80, e 1.76; 9.41 ms/sweep
+L96_th1.8_T0.2: N=16589 burn-in |m| 10, e 20 sweeps; tau_int |m| 0.50, e 1.60; 2.73 ms/sweep
+L96_th1.8_T0.6: N=16589 burn-in |m| 10, e 400 sweeps; tau_int |m| 1.44, e 1.48; 3.91 ms/sweep
+L96_th1.6_T0.4: N=14746 burn-in |m| 10, e 10 sweeps; tau_int |m| 1.01, e 1.42; 4.16 ms/sweep
+Done. burn-in summary recomputed from saved traces.
+L96_th6.0_T0.8: N=55296 burn-in |m| 10 (+1 isolated), e 10 (+0 isolated) sweeps; tau_int |m| 1.30, e 1.51; 15.16 ms/sweep
+L96_th6.0_T1.2: N=55296 burn-in |m| 10 (+0 isolated), e 10 (+3 isolated) sweeps; tau_int |m| 0.80, e 1.76; 9.41 ms/sweep
+L96_th1.8_T0.2: N=16589 burn-in |m| 10 (+0 isolated), e 20 (+0 isolated) sweeps; tau_int |m| 0.50, e 1.60; 2.73 ms/sweep
+L96_th1.8_T0.6: N=16589 burn-in |m| 10 (+0 isolated), e 10 (+1 isolated) sweeps; tau_int |m| 1.44, e 1.48; 3.91 ms/sweep
+L96_th1.6_T0.4: N=14746 burn-in |m| 10 (+0 isolated), e 10 (+0 isolated) sweeps; tau_int |m| 1.01, e 1.42; 4.16 ms/sweep
+Done. burn-in summary recomputed from saved traces.

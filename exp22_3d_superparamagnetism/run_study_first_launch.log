@@ -1,0 +1,5 @@
+exp22: 720 units to run (720 total), 2 workers
+[1/720] loop L=64 theta=3.0 rep=1 rate=256 wall=160s elapsed=160s eta_naive=115125s eta_cost=14378s
+[2/720] loop L=64 theta=3.0 rep=0 rate=256 wall=160s elapsed=160s eta_naive=57487s eta_cost=7109s
+/opt/homebrew/Cellar/python@3.12/3.12.2_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

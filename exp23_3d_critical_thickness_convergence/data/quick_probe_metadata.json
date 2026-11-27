@@ -1,0 +1,28 @@
+{
+  "purpose": "coarse peak probe for window placement only",
+  "PROBE_SEED": 20261127,
+  "THETAS": [
+    1.8
+  ],
+  "L_VALUES": [
+    32,
+    48
+  ],
+  "N_REP": 2,
+  "EQ_SWEEPS": 20,
+  "MEASURE_SWEEPS": 40,
+  "T_GRIDS": {
+    "1.8_32": [
+      0.3,
+      0.6,
+      0.9,
+      1.2
+    ],
+    "1.8_48": [
+      0.3,
+      0.6,
+      0.9,
+      1.2
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "experiment": "exp23_3d_critical_thickness_convergence",
+  "MASTER_SEED": 20261124,
+  "EXP18_MASTER_SEED": 20260817,
+  "THETAS": [
+    1.0,
+    2.0
+  ],
+  "L_VALUES": [
+    32
+  ],
+  "N_REP": 2,
+  "EQ_SWEEPS": 30,
+  "MEASURE_SWEEPS": 60,
+  "MAX_WORKERS": 3,
+  "T_GRIDS": {
+    "1.0_32": [
+      0.2,
+      0.5,
+      0.8,
+      1.1,
+      1.4
+    ],
+    "2.0_32": [
+      0.68,
+      0.72,
+      0.76,
+      0.8,
+      0.84,
+      0.88,
+      0.92
+    ]
+  },
+  "growth_rule": "BD (exp20 rule, layer-chunked RNG draws = exp18 at integer theta)",
+  "coupling": "NN Ising, J=1, x/z periodic, y open, non-magnetic substrate",
+  "algorithm": "Swendsen-Wang, bond list, independent random start per T",
+  "chi_definition": "N(<m^2>-<|m|>^2)/T",
+  "C_definition": "N(<e^2>-<e>^2)/T^2",
+  "geometry_seed_note": "L=32 integer theta use exp18's geometry seeds (geom_source=exp18)"
+}

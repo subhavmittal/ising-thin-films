@@ -1,0 +1,93 @@
+{
+  "V1": {
+    "3D cube": {
+      "estimate": 0.3114184235247091,
+      "pairwise": [
+        0.3144465358912907,
+        0.30839031115812754
+      ],
+      "exact": 0.3116,
+      "passed": true
+    },
+    "2D monolayer": {
+      "estimate": 0.5897696074477481,
+      "pairwise": [
+        0.5874034566626244,
+        0.5921357582328718
+      ],
+      "exact": 0.5927,
+      "passed": true
+    }
+  },
+  "V2": {
+    "identical_to_exp18": true,
+    "layers": {
+      "1": {
+        "P": 0.16939453125,
+        "P_sem": 0.010501277701264548,
+        "P_ref": 0.174,
+        "mean_height": 1.3532421875,
+        "mean_height_ref": 1.35,
+        "passed": true
+      },
+      "2": {
+        "P": 0.918115234375,
+        "P_sem": 0.004860685074663283,
+        "P_ref": 0.926,
+        "mean_height": 3.50712890625,
+        "mean_height_ref": 3.51,
+        "passed": true
+      },
+      "3": {
+        "P": 0.9730468750000001,
+        "P_sem": 0.0014144551209798874,
+        "P_ref": 0.969,
+        "mean_height": 6.15033203125,
+        "mean_height_ref": 6.15,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  "V3": {
+    "stick1_equals_BD": true,
+    "mix1_equals_BD": true,
+    "rd_porosity": 0.0,
+    "passed": true
+  },
+  "V4": {
+    "passed": true
+  },
+  "V5": {
+    "porosity": {
+      "BD": 0.4281716136289765,
+      "BDSTICK 0.5": 0.2877696074149038,
+      "BDSTICK 0.2": 0.14152646593860563,
+      "RD": 0.0
+    },
+    "passed": true
+  },
+  "V6": {
+    "BD": {
+      "deposit_s": 0.051045894622802734,
+      "cluster_s": 0.006582021713256836
+    },
+    "BDSTICK 0.5": {
+      "deposit_s": 0.07108211517333984,
+      "cluster_s": 0.006485939025878906
+    },
+    "BDSTICK 0.2": {
+      "deposit_s": 0.07457304000854492,
+      "cluster_s": 0.006407022476196289
+    },
+    "MIX 0.5": {
+      "deposit_s": 0.04804182052612305,
+      "cluster_s": 0.005795955657958984
+    },
+    "RAND 4": {
+      "deposit_s": 0.0005366802215576172,
+      "cluster_s": 0.004936933517456055
+    }
+  },
+  "all_passed": true
+}

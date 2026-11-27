@@ -1,0 +1,71 @@
+Plateau P (mean of last coverage points) vs L:
+  BD           G: 0.981/0.980/0.980  CSH: 0.728/0.727/0.727  LSH: 0.543/0.543/0.545   (L=64/128/256)
+  BDSTICK 0.5  G: 0.984/0.984/0.984  CSH: 0.888/0.886/0.887  LSH: 0.796/0.796/0.796   (L=64/128/256)
+  BDSTICK 0.2  G: 0.989/0.989/0.989  CSH: 0.953/0.953/0.953  LSH: 0.854/0.855/0.855   (L=64/128/256)
+  MIX 0.5      G: 0.984/0.984/0.984  CSH: 0.900/0.900/0.900  LSH: 0.803/0.802/0.802   (L=64/128/256)
+
+L = 128: matched-P comparisons (ratio = S'(first)/S'(second))
+  BD
+    G/LSH                  P 0.10-0.47: median 1.28 (range 1.05-2.73), median z +3.7, >3 sigma at 75%, |z|<2 at 6%
+    G/CSH                  P 0.10-0.65: median 1.09 (range 0.95-4.55), median z +1.0, >3 sigma at 22%, |z|<2 at 70%
+    CSH/LSH                P 0.10-0.47: median 1.25 (range 1.10-2.21), median z +3.6, >3 sigma at 81%, |z|<2 at 0%
+    LSH vs RAND envelope   above envelope at 0%, inside at 94%, median ratio to envelope top 0.67
+    G vs RAND envelope     above envelope at 67%, inside at 33%, median ratio to envelope top 1.24
+  BDSTICK 0.5
+    G/LSH                  P 0.10-0.72: median 1.60 (range 1.17-25.36), median z +6.0, >3 sigma at 100%, |z|<2 at 0%
+    G/CSH                  P 0.10-0.82: median 1.28 (range 0.99-5.98), median z +2.1, >3 sigma at 7%, |z|<2 at 43%
+    CSH/LSH                P 0.10-0.72: median 1.37 (range 1.12-14.83), median z +4.5, >3 sigma at 88%, |z|<2 at 0%
+    LSH vs RAND envelope   above envelope at 0%, inside at 62%, median ratio to envelope top 0.48
+    G vs RAND envelope     above envelope at 55%, inside at 45%, median ratio to envelope top 1.02
+  BDSTICK 0.2
+    G/LSH                  P 0.10-0.80: median 1.38 (range 1.20-35.22), median z +4.5, >3 sigma at 100%, |z|<2 at 0%
+    G/CSH                  P 0.10-0.88: median 1.09 (range 1.00-2.45), median z +1.1, >3 sigma at 6%, |z|<2 at 78%
+    CSH/LSH                P 0.10-0.80: median 1.30 (range 1.13-20.53), median z +3.5, >3 sigma at 69%, |z|<2 at 0%
+    LSH vs RAND envelope   above envelope at 0%, inside at 72%, median ratio to envelope top 0.46
+    G vs RAND envelope     above envelope at 36%, inside at 64%, median ratio to envelope top 0.82
+  MIX 0.5
+    G/LSH                  P 0.10-0.75: median 1.62 (range 1.19-38.34), median z +5.7, >3 sigma at 100%, |z|<2 at 0%
+    G/CSH                  P 0.10-0.82: median 1.15 (range 1.00-3.60), median z +1.7, >3 sigma at 13%, |z|<2 at 70%
+    CSH/LSH                P 0.10-0.75: median 1.41 (range 1.14-14.25), median z +4.2, >3 sigma at 100%, |z|<2 at 0%
+    LSH vs RAND envelope   above envelope at 0%, inside at 59%, median ratio to envelope top 0.47
+    G vs RAND envelope     above envelope at 45%, inside at 55%, median ratio to envelope top 0.96
+
+L = 256: matched-P comparisons (ratio = S'(first)/S'(second))
+  BD
+    G/LSH                  P 0.10-0.47: median 1.33 (range 1.02-3.83), median z +4.3, >3 sigma at 62%, |z|<2 at 12%
+    G/CSH                  P 0.10-0.65: median 1.25 (range 0.93-6.33), median z +2.5, >3 sigma at 26%, |z|<2 at 43%
+    CSH/LSH                P 0.10-0.47: median 1.35 (range 1.04-2.66), median z +3.4, >3 sigma at 69%, |z|<2 at 19%
+    LSH vs RAND envelope   above envelope at 0%, inside at 88%, median ratio to envelope top 0.66
+    G vs RAND envelope     above envelope at 70%, inside at 30%, median ratio to envelope top 1.36
+  BDSTICK 0.5
+    G/LSH                  P 0.10-0.72: median 1.57 (range 1.19-46.92), median z +5.4, >3 sigma at 100%, |z|<2 at 0%
+    G/CSH                  P 0.10-0.82: median 1.06 (range 0.97-7.07), median z +1.0, >3 sigma at 10%, |z|<2 at 70%
+    CSH/LSH                P 0.10-0.72: median 1.62 (range 1.17-20.36), median z +4.8, >3 sigma at 100%, |z|<2 at 0%
+    LSH vs RAND envelope   above envelope at 0%, inside at 65%, median ratio to envelope top 0.44
+    G vs RAND envelope     above envelope at 52%, inside at 48%, median ratio to envelope top 1.02
+  BDSTICK 0.2
+    G/LSH                  P 0.10-0.80: median 1.70 (range 1.11-46.72), median z +5.1, >3 sigma at 100%, |z|<2 at 0%
+    G/CSH                  P 0.10-0.88: median 1.07 (range 0.97-2.11), median z +0.8, >3 sigma at 6%, |z|<2 at 84%
+    CSH/LSH                P 0.10-0.80: median 1.52 (range 1.09-33.93), median z +4.4, >3 sigma at 90%, |z|<2 at 0%
+    LSH vs RAND envelope   above envelope at 0%, inside at 66%, median ratio to envelope top 0.44
+    G vs RAND envelope     above envelope at 45%, inside at 55%, median ratio to envelope top 0.92
+  MIX 0.5
+    G/LSH                  P 0.10-0.75: median 1.68 (range 1.29-56.84), median z +6.1, >3 sigma at 100%, |z|<2 at 0%
+    G/CSH                  P 0.10-0.82: median 1.12 (range 1.05-5.12), median z +1.7, >3 sigma at 27%, |z|<2 at 57%
+    CSH/LSH                P 0.10-0.75: median 1.54 (range 1.20-19.03), median z +4.5, >3 sigma at 100%, |z|<2 at 0%
+    LSH vs RAND envelope   above envelope at 0%, inside at 63%, median ratio to envelope top 0.43
+    G vs RAND envelope     above envelope at 52%, inside at 48%, median ratio to envelope top 1.01
+
+S' at fixed P (L=256):
+  BD           G: 2325/1773/309  CSH: 2371/1189/-  LSH: 1684/-/-   (P=0.3/0.5/0.75)
+  BDSTICK 0.5  G: 1633/1296/271  CSH: 1666/1207/60  LSH: 1327/588/-   (P=0.3/0.5/0.75)
+  BDSTICK 0.2  G: 1489/1171/237  CSH: 1417/1093/157  LSH: 1102/612/10   (P=0.3/0.5/0.75)
+  MIX 0.5      G: 1622/1286/191  CSH: 1464/1162/64  LSH: 1084/642/3   (P=0.3/0.5/0.75)
+
+Singleton share of fragment mass (L=256):
+  BD           G: 0.02/0.03/0.05  CSH: 0.11/0.15/-  LSH: 0.19/0.26/-   (P=0.3/0.5/0.75)
+  BDSTICK 0.5  G: 0.02/0.02/0.04  CSH: 0.07/0.10/0.19  LSH: 0.19/0.26/0.48   (P=0.3/0.5/0.75)
+  BDSTICK 0.2  G: 0.02/0.02/0.04  CSH: 0.04/0.06/0.11  LSH: 0.17/0.24/0.45   (P=0.3/0.5/0.75)
+  MIX 0.5      G: 0.02/0.02/0.04  CSH: 0.07/0.09/0.18  LSH: 0.19/0.26/0.49   (P=0.3/0.5/0.75)
+
+Figures: figures/step3_Sprime_vs_P_shuffles.png, step3_P_vs_theta_plateaus.png, step3_ratio_grown_over_shuffled.png

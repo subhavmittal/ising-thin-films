@@ -1,0 +1,78 @@
+{
+  "experiment": "exp24_film_dimension",
+  "master_seed": 20261124,
+  "seed_layout": "SeedSequence(MASTER_SEED).spawn(6) -> [BD2D, RAND2D, PERC2D, CARPET, BD3D, RAND3D]; BD/RAND streams spawn(len(L)) then spawn(reps) per L; BD measurement rng = child.spawn(1)[0]",
+  "quick": true,
+  "config": {
+    "L2": [
+      128,
+      256
+    ],
+    "reps2": 2,
+    "r2": 0.5,
+    "Y_LO2": 16,
+    "Lp": 256,
+    "reps_p": 2,
+    "carpet_level": 4,
+    "L3": [
+      32
+    ],
+    "reps3": 2,
+    "r3": 1.0,
+    "Y_LO3": 8,
+    "prefix": "quick_"
+  },
+  "ells_2d": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768,
+    1024
+  ],
+  "ells_3d": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "ells_carpet_extra": [
+    9,
+    27,
+    81,
+    243,
+    729
+  ],
+  "rmax_corr": 64,
+  "window_rule": "y_lo = Y_LO; y_hi = floor(min(min(h) - 2W, mean(h) - 5W))",
+  "box_size_rule": "ell <= min(window shape) // 4",
+  "sandbox": "200k random occupied centres per replica; box [c-ell//2, c-ell//2+ell)",
+  "pores": "empty-set components inside the bulk window, 4- and 8-connectivity, edge-touching components excluded",
+  "p_c_square_site": 0.592746,
+  "deposition_modules": {
+    "deposition_multilayer.py": "verbatim copy of exp10",
+    "deposition_3d_multilayer.py": "verbatim copy of exp20"
+  },
+  "runtime_s": 1.1246228218078613
+}

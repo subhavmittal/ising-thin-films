@@ -1,0 +1,601 @@
+[1/600] BD L=32 theta=0.1 done elapsed=0s eta_naive=251s
+[2/600] BD L=32 theta=0.2 done elapsed=0s eta_naive=128s
+[3/600] BD L=32 theta=0.3 done elapsed=0s eta_naive=91s
+[4/600] BD L=32 theta=0.4 done elapsed=1s eta_naive=75s
+[5/600] BD L=32 theta=0.5 done elapsed=1s eta_naive=63s
+[6/600] BD L=32 theta=0.6 done elapsed=1s eta_naive=53s
+[7/600] BD L=32 theta=0.7 done elapsed=1s eta_naive=50s
+[8/600] BD L=32 theta=0.8 done elapsed=1s eta_naive=47s
+[9/600] BD L=32 theta=0.9 done elapsed=1s eta_naive=46s
+[10/600] BD L=32 theta=1.0 done elapsed=1s eta_naive=42s
+[11/600] BD L=32 theta=1.1 done elapsed=1s eta_naive=39s
+[12/600] BD L=32 theta=1.2 done elapsed=1s eta_naive=39s
+[13/600] BD L=32 theta=1.3 done elapsed=1s eta_naive=37s
+[14/600] BD L=32 theta=1.4 done elapsed=1s eta_naive=36s
+[15/600] BD L=32 theta=1.5 done elapsed=1s eta_naive=35s
+[16/600] BD L=32 theta=1.6 done elapsed=1s eta_naive=34s
+[17/600] BD L=32 theta=1.8 done elapsed=1s eta_naive=36s
+[18/600] BD L=32 theta=1.7 done elapsed=1s eta_naive=34s
+[19/600] BD L=32 theta=1.9 done elapsed=1s eta_naive=34s
+[20/600] BD L=32 theta=2.1 done elapsed=1s eta_naive=37s
+[21/600] BD L=32 theta=2.0 done elapsed=1s eta_naive=35s
+[22/600] BD L=32 theta=2.2 done elapsed=1s eta_naive=34s
+[23/600] BD L=32 theta=2.3 done elapsed=1s eta_naive=35s
+[24/600] BD L=32 theta=2.4 done elapsed=1s eta_naive=35s
+[25/600] BD L=64 theta=0.1 done elapsed=1s eta_naive=34s
+[26/600] BD L=32 theta=2.5 done elapsed=2s eta_naive=35s
+[27/600] BD L=64 theta=0.2 done elapsed=2s eta_naive=35s
+[28/600] BD L=32 theta=2.6 done elapsed=2s eta_naive=34s
+[29/600] BD L=32 theta=2.7 done elapsed=2s eta_naive=33s
+[30/600] BD L=64 theta=0.3 done elapsed=2s eta_naive=33s
+[31/600] BD L=32 theta=2.8 done elapsed=2s eta_naive=34s
+[32/600] BD L=32 theta=3.0 done elapsed=2s eta_naive=33s
+[33/600] BD L=32 theta=2.9 done elapsed=2s eta_naive=33s
+[34/600] BD L=64 theta=0.4 done elapsed=2s eta_naive=32s
+[35/600] BD L=64 theta=0.5 done elapsed=2s eta_naive=33s
+[36/600] BD L=64 theta=0.6 done elapsed=2s eta_naive=33s
+[37/600] BD L=64 theta=0.7 done elapsed=2s eta_naive=34s
+[38/600] BD L=64 theta=0.8 done elapsed=2s eta_naive=37s
+[39/600] BD L=64 theta=0.9 done elapsed=3s eta_naive=37s
+[40/600] BD L=64 theta=1.1 done elapsed=3s eta_naive=36s
+[41/600] BD L=64 theta=1.0 done elapsed=3s eta_naive=36s
+[42/600] BD L=64 theta=1.3 done elapsed=3s eta_naive=37s
+[43/600] BD L=64 theta=1.2 done elapsed=3s eta_naive=38s
+[44/600] BD L=64 theta=1.4 done elapsed=3s eta_naive=39s
+[45/600] BD L=64 theta=1.5 done elapsed=3s eta_naive=40s
+[46/600] BD L=64 theta=1.6 done elapsed=4s eta_naive=45s
+[47/600] BD L=64 theta=1.8 done elapsed=4s eta_naive=44s
+[48/600] BD L=64 theta=1.7 done elapsed=4s eta_naive=45s
+[49/600] BD L=64 theta=1.9 done elapsed=4s eta_naive=47s
+[50/600] BD L=64 theta=2.0 done elapsed=4s eta_naive=48s
+[51/600] BD L=64 theta=2.1 done elapsed=4s eta_naive=48s
+[52/600] BD L=64 theta=2.2 done elapsed=5s eta_naive=49s
+[53/600] BD L=64 theta=2.3 done elapsed=5s eta_naive=49s
+[54/600] BD L=128 theta=0.1 done elapsed=5s eta_naive=51s
+[55/600] BD L=64 theta=2.4 done elapsed=6s eta_naive=55s
+[56/600] BD L=64 theta=2.6 done elapsed=6s eta_naive=54s
+[57/600] BD L=128 theta=0.2 done elapsed=6s eta_naive=54s
+[58/600] BD L=64 theta=2.5 done elapsed=6s eta_naive=53s
+[59/600] BD L=64 theta=2.7 done elapsed=6s eta_naive=56s
+[60/600] BD L=128 theta=0.3 done elapsed=6s eta_naive=57s
+[61/600] BD L=64 theta=2.8 done elapsed=6s eta_naive=57s
+[62/600] BD L=64 theta=3.0 done elapsed=7s eta_naive=58s
+[63/600] BD L=64 theta=2.9 done elapsed=7s eta_naive=57s
+[64/600] BD L=128 theta=0.4 done elapsed=7s eta_naive=57s
+[65/600] BD L=128 theta=0.5 done elapsed=7s eta_naive=58s
+[66/600] BD L=128 theta=0.6 done elapsed=7s eta_naive=61s
+[67/600] BD L=128 theta=0.7 done elapsed=8s eta_naive=65s
+[68/600] BD L=128 theta=0.8 done elapsed=9s eta_naive=69s
+[69/600] BD L=128 theta=0.9 done elapsed=9s eta_naive=70s
+[70/600] BD L=128 theta=1.0 done elapsed=10s eta_naive=74s
+[71/600] BD L=128 theta=1.1 done elapsed=10s eta_naive=74s
+[72/600] BD L=128 theta=1.2 done elapsed=10s eta_naive=76s
+[73/600] BD L=128 theta=1.3 done elapsed=11s eta_naive=79s
+[74/600] BD L=128 theta=1.4 done elapsed=12s eta_naive=82s
+[75/600] BD L=128 theta=1.5 done elapsed=12s eta_naive=87s
+[76/600] BD L=128 theta=1.6 done elapsed=13s eta_naive=92s
+[77/600] BD L=128 theta=1.7 done elapsed=14s eta_naive=96s
+[78/600] BD L=128 theta=1.8 done elapsed=15s eta_naive=100s
+[79/600] BD L=128 theta=1.9 done elapsed=16s eta_naive=102s
+[80/600] BD L=128 theta=2.0 done elapsed=16s eta_naive=106s
+[81/600] BD L=128 theta=2.1 done elapsed=17s eta_naive=110s
+[82/600] BD L=128 theta=2.2 done elapsed=18s eta_naive=114s
+[83/600] BD L=128 theta=2.3 done elapsed=19s eta_naive=120s
+[84/600] BD L=128 theta=2.4 done elapsed=20s eta_naive=124s
+[85/600] BD L=256 theta=0.1 done elapsed=21s eta_naive=124s
+[86/600] BD L=128 theta=2.5 done elapsed=22s eta_naive=130s
+[87/600] BD L=128 theta=2.6 done elapsed=23s eta_naive=134s
+[88/600] BD L=256 theta=0.2 done elapsed=23s eta_naive=133s
+[89/600] BD L=128 theta=2.7 done elapsed=23s eta_naive=134s
+[90/600] BD L=256 theta=0.3 done elapsed=24s eta_naive=138s
+[91/600] BD L=128 theta=2.8 done elapsed=25s eta_naive=139s
+[92/600] BD L=128 theta=2.9 done elapsed=26s eta_naive=146s
+[93/600] BD L=256 theta=0.4 done elapsed=27s eta_naive=146s
+[94/600] BD L=128 theta=3.0 done elapsed=27s eta_naive=146s
+[95/600] BD L=256 theta=0.5 done elapsed=29s eta_naive=152s
+[96/600] BD L=256 theta=0.6 done elapsed=30s eta_naive=156s
+[97/600] BD L=256 theta=0.7 done elapsed=32s eta_naive=164s
+[98/600] BD L=256 theta=0.8 done elapsed=34s eta_naive=175s
+[99/600] BD L=256 theta=0.9 done elapsed=36s eta_naive=181s
+[100/600] BD L=256 theta=1.0 done elapsed=39s eta_naive=193s
+[101/600] BD L=256 theta=1.1 done elapsed=40s eta_naive=199s
+[102/600] BD L=256 theta=1.2 done elapsed=42s eta_naive=205s
+[103/600] BD L=256 theta=1.3 done elapsed=45s eta_naive=217s
+[104/600] BD L=256 theta=1.4 done elapsed=47s eta_naive=225s
+[105/600] BD L=256 theta=1.5 done elapsed=50s eta_naive=237s
+[106/600] BD L=256 theta=1.6 done elapsed=55s eta_naive=256s
+[107/600] BD L=256 theta=1.7 done elapsed=57s eta_naive=262s
+[108/600] BD L=256 theta=1.8 done elapsed=62s eta_naive=280s
+[109/600] BD L=256 theta=1.9 done elapsed=65s eta_naive=292s
+[110/600] BD L=256 theta=2.0 done elapsed=68s eta_naive=303s
+[111/600] BD L=256 theta=2.1 done elapsed=73s eta_naive=321s
+[112/600] BD L=256 theta=2.2 done elapsed=76s eta_naive=333s
+[113/600] BD L=256 theta=2.3 done elapsed=81s eta_naive=351s
+[114/600] BDSTICK 0.5 L=32 theta=0.1 done elapsed=82s eta_naive=348s
+[115/600] BDSTICK 0.5 L=32 theta=0.2 done elapsed=82s eta_naive=344s
+[116/600] BDSTICK 0.5 L=32 theta=0.3 done elapsed=82s eta_naive=341s
+[117/600] BDSTICK 0.5 L=32 theta=0.4 done elapsed=82s eta_naive=338s
+[118/600] BDSTICK 0.5 L=32 theta=0.5 done elapsed=82s eta_naive=335s
+[119/600] BDSTICK 0.5 L=32 theta=0.6 done elapsed=82s eta_naive=332s
+[120/600] BDSTICK 0.5 L=32 theta=0.7 done elapsed=82s eta_naive=330s
+[121/600] BDSTICK 0.5 L=32 theta=0.8 done elapsed=83s eta_naive=327s
+[122/600] BDSTICK 0.5 L=32 theta=0.9 done elapsed=83s eta_naive=325s
+[123/600] BDSTICK 0.5 L=32 theta=1.0 done elapsed=83s eta_naive=323s
+[124/600] BDSTICK 0.5 L=32 theta=1.1 done elapsed=84s eta_naive=321s
+[125/600] BDSTICK 0.5 L=32 theta=1.2 done elapsed=84s eta_naive=320s
+[126/600] BDSTICK 0.5 L=32 theta=1.3 done elapsed=84s eta_naive=318s
+[127/600] BDSTICK 0.5 L=32 theta=1.4 done elapsed=85s eta_naive=316s
+[128/600] BDSTICK 0.5 L=32 theta=1.5 done elapsed=85s eta_naive=315s
+[129/600] BDSTICK 0.5 L=32 theta=1.6 done elapsed=86s eta_naive=314s
+[130/600] BDSTICK 0.5 L=32 theta=1.7 done elapsed=86s eta_naive=312s
+[131/600] BDSTICK 0.5 L=32 theta=1.8 done elapsed=87s eta_naive=311s
+[132/600] BD L=256 theta=2.4 done elapsed=87s eta_naive=309s
+[133/600] BDSTICK 0.5 L=32 theta=1.9 done elapsed=87s eta_naive=307s
+[134/600] BDSTICK 0.5 L=32 theta=2.0 done elapsed=88s eta_naive=305s
+[135/600] BDSTICK 0.5 L=32 theta=2.1 done elapsed=88s eta_naive=303s
+[136/600] BDSTICK 0.5 L=32 theta=2.2 done elapsed=88s eta_naive=302s
+[137/600] BDSTICK 0.5 L=32 theta=2.3 done elapsed=89s eta_naive=300s
+[138/600] BDSTICK 0.5 L=32 theta=2.4 done elapsed=89s eta_naive=298s
+[139/600] BDSTICK 0.5 L=32 theta=2.5 done elapsed=90s eta_naive=297s
+[140/600] BDSTICK 0.5 L=32 theta=2.6 done elapsed=90s eta_naive=295s
+[141/600] BDSTICK 0.5 L=32 theta=2.7 done elapsed=90s eta_naive=294s
+[142/600] BD L=256 theta=2.5 done elapsed=91s eta_naive=292s
+[143/600] BDSTICK 0.5 L=32 theta=2.8 done elapsed=91s eta_naive=290s
+[144/600] BDSTICK 0.5 L=64 theta=0.1 done elapsed=91s eta_naive=287s
+[145/600] BDSTICK 0.5 L=64 theta=0.2 done elapsed=91s eta_naive=285s
+[146/600] BDSTICK 0.5 L=64 theta=0.3 done elapsed=91s eta_naive=284s
+[147/600] BDSTICK 0.5 L=32 theta=2.9 done elapsed=91s eta_naive=281s
+[148/600] BDSTICK 0.5 L=32 theta=3.0 done elapsed=91s eta_naive=279s
+[149/600] BDSTICK 0.5 L=64 theta=0.4 done elapsed=92s eta_naive=278s
+[150/600] BDSTICK 0.5 L=64 theta=0.5 done elapsed=92s eta_naive=275s
+[151/600] BDSTICK 0.5 L=64 theta=0.6 done elapsed=92s eta_naive=274s
+[152/600] BDSTICK 0.5 L=64 theta=0.7 done elapsed=92s eta_naive=273s
+[153/600] BDSTICK 0.5 L=64 theta=0.8 done elapsed=93s eta_naive=271s
+[154/600] BDSTICK 0.5 L=64 theta=0.9 done elapsed=93s eta_naive=270s
+[155/600] BDSTICK 0.5 L=64 theta=1.0 done elapsed=94s eta_naive=269s
+[156/600] BDSTICK 0.5 L=64 theta=1.1 done elapsed=94s eta_naive=267s
+[157/600] BDSTICK 0.5 L=64 theta=1.2 done elapsed=95s eta_naive=267s
+[158/600] BDSTICK 0.5 L=64 theta=1.3 done elapsed=95s eta_naive=266s
+[159/600] BDSTICK 0.5 L=64 theta=1.4 done elapsed=96s eta_naive=265s
+[160/600] BDSTICK 0.5 L=64 theta=1.5 done elapsed=96s eta_naive=265s
+[161/600] BDSTICK 0.5 L=64 theta=1.6 done elapsed=97s eta_naive=264s
+[162/600] BD L=256 theta=2.6 done elapsed=97s eta_naive=262s
+[163/600] BDSTICK 0.5 L=64 theta=1.7 done elapsed=98s eta_naive=261s
+[164/600] BDSTICK 0.5 L=64 theta=1.8 done elapsed=98s eta_naive=261s
+[165/600] BDSTICK 0.5 L=64 theta=1.9 done elapsed=99s eta_naive=261s
+[166/600] BDSTICK 0.5 L=64 theta=2.0 done elapsed=99s eta_naive=259s
+[167/600] BDSTICK 0.5 L=64 theta=2.1 done elapsed=100s eta_naive=259s
+[168/600] BDSTICK 0.5 L=64 theta=2.2 done elapsed=101s eta_naive=259s
+[169/600] BD L=256 theta=2.7 done elapsed=102s eta_naive=259s
+[170/600] BDSTICK 0.5 L=64 theta=2.3 done elapsed=102s eta_naive=257s
+[171/600] BDSTICK 0.5 L=64 theta=2.4 done elapsed=102s eta_naive=256s
+[172/600] BDSTICK 0.5 L=64 theta=2.5 done elapsed=103s eta_naive=256s
+[173/600] BDSTICK 0.5 L=64 theta=2.6 done elapsed=104s eta_naive=257s
+[174/600] BDSTICK 0.5 L=128 theta=0.1 done elapsed=104s eta_naive=255s
+[175/600] BDSTICK 0.5 L=64 theta=2.7 done elapsed=105s eta_naive=255s
+[176/600] BDSTICK 0.5 L=64 theta=2.8 done elapsed=105s eta_naive=253s
+[177/600] BDSTICK 0.5 L=128 theta=0.2 done elapsed=105s eta_naive=251s
+[178/600] BDSTICK 0.5 L=64 theta=2.9 done elapsed=105s eta_naive=250s
+[179/600] BDSTICK 0.5 L=128 theta=0.3 done elapsed=106s eta_naive=249s
+[180/600] BD L=256 theta=2.8 done elapsed=106s eta_naive=248s
+[181/600] BDSTICK 0.5 L=64 theta=3.0 done elapsed=106s eta_naive=246s
+[182/600] BDSTICK 0.5 L=128 theta=0.4 done elapsed=107s eta_naive=245s
+[183/600] BDSTICK 0.5 L=128 theta=0.5 done elapsed=107s eta_naive=244s
+[184/600] BDSTICK 0.5 L=128 theta=0.6 done elapsed=108s eta_naive=244s
+[185/600] BDSTICK 0.5 L=128 theta=0.7 done elapsed=109s eta_naive=244s
+[186/600] BDSTICK 0.5 L=128 theta=0.8 done elapsed=110s eta_naive=244s
+[187/600] BDSTICK 0.5 L=128 theta=0.9 done elapsed=110s eta_naive=243s
+[188/600] BDSTICK 0.5 L=128 theta=1.0 done elapsed=111s eta_naive=244s
+[189/600] BDSTICK 0.5 L=128 theta=1.1 done elapsed=112s eta_naive=244s
+[190/600] BD L=256 theta=2.9 done elapsed=113s eta_naive=243s
+[191/600] BDSTICK 0.5 L=128 theta=1.2 done elapsed=113s eta_naive=242s
+[192/600] BDSTICK 0.5 L=128 theta=1.3 done elapsed=115s eta_naive=244s
+[193/600] BDSTICK 0.5 L=128 theta=1.4 done elapsed=116s eta_naive=245s
+[194/600] BDSTICK 0.5 L=128 theta=1.5 done elapsed=117s eta_naive=244s
+[195/600] BD L=256 theta=3.0 done elapsed=118s eta_naive=244s
+[196/600] BDSTICK 0.5 L=128 theta=1.6 done elapsed=119s eta_naive=244s
+[197/600] BDSTICK 0.5 L=128 theta=1.7 done elapsed=120s eta_naive=245s
+[198/600] BDSTICK 0.5 L=128 theta=1.8 done elapsed=121s eta_naive=246s
+[199/600] BDSTICK 0.5 L=128 theta=1.9 done elapsed=122s eta_naive=245s
+[200/600] BDSTICK 0.5 L=128 theta=2.0 done elapsed=124s eta_naive=247s
+[201/600] BDSTICK 0.5 L=128 theta=2.1 done elapsed=126s eta_naive=250s
+[202/600] BDSTICK 0.5 L=128 theta=2.2 done elapsed=127s eta_naive=250s
+[203/600] BDSTICK 0.5 L=128 theta=2.3 done elapsed=128s eta_naive=251s
+[204/600] BDSTICK 0.5 L=128 theta=2.4 done elapsed=130s eta_naive=252s
+[205/600] BDSTICK 0.5 L=256 theta=0.1 done elapsed=130s eta_naive=250s
+[206/600] BDSTICK 0.5 L=128 theta=2.5 done elapsed=131s eta_naive=251s
+[207/600] BDSTICK 0.5 L=256 theta=0.2 done elapsed=133s eta_naive=253s
+[208/600] BDSTICK 0.5 L=128 theta=2.6 done elapsed=133s eta_naive=251s
+[209/600] BDSTICK 0.5 L=128 theta=2.7 done elapsed=134s eta_naive=252s
+[210/600] BDSTICK 0.5 L=256 theta=0.3 done elapsed=135s eta_naive=250s
+[211/600] BDSTICK 0.5 L=128 theta=2.8 done elapsed=137s eta_naive=252s
+[212/600] BDSTICK 0.5 L=256 theta=0.4 done elapsed=138s eta_naive=253s
+[213/600] BDSTICK 0.5 L=128 theta=2.9 done elapsed=139s eta_naive=253s
+[214/600] BDSTICK 0.5 L=128 theta=3.0 done elapsed=141s eta_naive=255s
+[215/600] BDSTICK 0.5 L=256 theta=0.5 done elapsed=142s eta_naive=253s
+[216/600] BDSTICK 0.5 L=256 theta=0.6 done elapsed=143s eta_naive=255s
+[217/600] BDSTICK 0.5 L=256 theta=0.7 done elapsed=147s eta_naive=259s
+[218/600] BDSTICK 0.5 L=256 theta=0.8 done elapsed=149s eta_naive=261s
+[219/600] BDSTICK 0.5 L=256 theta=0.9 done elapsed=152s eta_naive=265s
+[220/600] BDSTICK 0.5 L=256 theta=1.0 done elapsed=157s eta_naive=271s
+[221/600] BDSTICK 0.5 L=256 theta=1.1 done elapsed=160s eta_naive=274s
+[222/600] BDSTICK 0.5 L=256 theta=1.2 done elapsed=165s eta_naive=281s
+[223/600] BDSTICK 0.5 L=256 theta=1.3 done elapsed=167s eta_naive=282s
+[224/600] BDSTICK 0.5 L=256 theta=1.4 done elapsed=171s eta_naive=287s
+[225/600] BDSTICK 0.5 L=256 theta=1.5 done elapsed=177s eta_naive=295s
+[226/600] BDSTICK 0.5 L=256 theta=1.6 done elapsed=182s eta_naive=301s
+[227/600] BDSTICK 0.5 L=256 theta=1.7 done elapsed=187s eta_naive=308s
+[228/600] BDSTICK 0.5 L=256 theta=1.8 done elapsed=195s eta_naive=317s
+[229/600] BDSTICK 0.5 L=256 theta=1.9 done elapsed=200s eta_naive=324s
+[230/600] BDSTICK 0.5 L=256 theta=2.0 done elapsed=207s eta_naive=333s
+[231/600] BDSTICK 0.5 L=256 theta=2.1 done elapsed=211s eta_naive=337s
+[232/600] BDSTICK 0.5 L=256 theta=2.2 done elapsed=217s eta_naive=344s
+[233/600] BDSTICK 0.5 L=256 theta=2.3 done elapsed=225s eta_naive=355s
+[234/600] BDSTICK 0.2 L=32 theta=0.1 done elapsed=225s eta_naive=353s
+[235/600] BDSTICK 0.2 L=32 theta=0.2 done elapsed=226s eta_naive=350s
+[236/600] BDSTICK 0.2 L=32 theta=0.3 done elapsed=226s eta_naive=348s
+[237/600] BDSTICK 0.2 L=32 theta=0.4 done elapsed=226s eta_naive=346s
+[238/600] BDSTICK 0.2 L=32 theta=0.5 done elapsed=226s eta_naive=344s
+[239/600] BDSTICK 0.2 L=32 theta=0.6 done elapsed=226s eta_naive=342s
+[240/600] BDSTICK 0.2 L=32 theta=0.7 done elapsed=227s eta_naive=340s
+[241/600] BDSTICK 0.2 L=32 theta=0.8 done elapsed=227s eta_naive=338s
+[242/600] BDSTICK 0.2 L=32 theta=0.9 done elapsed=227s eta_naive=336s
+[243/600] BDSTICK 0.2 L=32 theta=1.0 done elapsed=227s eta_naive=334s
+[244/600] BDSTICK 0.2 L=32 theta=1.1 done elapsed=228s eta_naive=332s
+[245/600] BDSTICK 0.2 L=32 theta=1.2 done elapsed=228s eta_naive=331s
+[246/600] BDSTICK 0.2 L=32 theta=1.3 done elapsed=229s eta_naive=329s
+[247/600] BDSTICK 0.2 L=32 theta=1.4 done elapsed=229s eta_naive=328s
+[248/600] BDSTICK 0.2 L=32 theta=1.5 done elapsed=230s eta_naive=326s
+[249/600] BDSTICK 0.2 L=32 theta=1.6 done elapsed=230s eta_naive=325s
+[250/600] BDSTICK 0.5 L=256 theta=2.4 done elapsed=231s eta_naive=323s
+[251/600] BDSTICK 0.2 L=32 theta=1.7 done elapsed=231s eta_naive=321s
+[252/600] BDSTICK 0.2 L=32 theta=1.8 done elapsed=231s eta_naive=320s
+[253/600] BDSTICK 0.2 L=32 theta=1.9 done elapsed=232s eta_naive=318s
+[254/600] BDSTICK 0.2 L=32 theta=2.0 done elapsed=232s eta_naive=316s
+[255/600] BDSTICK 0.2 L=32 theta=2.1 done elapsed=232s eta_naive=314s
+[256/600] BDSTICK 0.2 L=32 theta=2.2 done elapsed=233s eta_naive=313s
+[257/600] BDSTICK 0.2 L=32 theta=2.3 done elapsed=233s eta_naive=311s
+[258/600] BDSTICK 0.2 L=32 theta=2.4 done elapsed=234s eta_naive=310s
+[259/600] BDSTICK 0.2 L=32 theta=2.5 done elapsed=234s eta_naive=308s
+[260/600] BDSTICK 0.2 L=32 theta=2.6 done elapsed=235s eta_naive=307s
+[261/600] BDSTICK 0.2 L=32 theta=2.7 done elapsed=235s eta_naive=305s
+[262/600] BDSTICK 0.2 L=32 theta=2.8 done elapsed=236s eta_naive=304s
+[263/600] BDSTICK 0.2 L=32 theta=2.9 done elapsed=236s eta_naive=303s
+[264/600] BDSTICK 0.2 L=64 theta=0.1 done elapsed=236s eta_naive=301s
+[265/600] BDSTICK 0.2 L=64 theta=0.2 done elapsed=237s eta_naive=299s
+[266/600] BDSTICK 0.2 L=32 theta=3.0 done elapsed=237s eta_naive=297s
+[267/600] BDSTICK 0.2 L=64 theta=0.3 done elapsed=237s eta_naive=295s
+[268/600] BDSTICK 0.2 L=64 theta=0.4 done elapsed=237s eta_naive=294s
+[269/600] BDSTICK 0.2 L=64 theta=0.5 done elapsed=238s eta_naive=292s
+[270/600] BDSTICK 0.2 L=64 theta=0.6 done elapsed=238s eta_naive=291s
+[271/600] BDSTICK 0.2 L=64 theta=0.7 done elapsed=238s eta_naive=289s
+[272/600] BDSTICK 0.2 L=64 theta=0.8 done elapsed=239s eta_naive=288s
+[273/600] BDSTICK 0.2 L=64 theta=0.9 done elapsed=240s eta_naive=287s
+[274/600] BDSTICK 0.2 L=64 theta=1.0 done elapsed=240s eta_naive=286s
+[275/600] BDSTICK 0.5 L=256 theta=2.5 done elapsed=241s eta_naive=284s
+[276/600] BDSTICK 0.2 L=64 theta=1.1 done elapsed=241s eta_naive=283s
+[277/600] BDSTICK 0.2 L=64 theta=1.2 done elapsed=242s eta_naive=282s
+[278/600] BDSTICK 0.2 L=64 theta=1.3 done elapsed=242s eta_naive=281s
+[279/600] BDSTICK 0.2 L=64 theta=1.4 done elapsed=243s eta_naive=279s
+[280/600] BDSTICK 0.2 L=64 theta=1.5 done elapsed=244s eta_naive=278s
+[281/600] BDSTICK 0.2 L=64 theta=1.6 done elapsed=244s eta_naive=277s
+[282/600] BDSTICK 0.2 L=64 theta=1.7 done elapsed=245s eta_naive=276s
+[283/600] BDSTICK 0.2 L=64 theta=1.8 done elapsed=246s eta_naive=276s
+[284/600] BDSTICK 0.2 L=64 theta=1.9 done elapsed=247s eta_naive=275s
+[285/600] BDSTICK 0.2 L=64 theta=2.0 done elapsed=248s eta_naive=274s
+[286/600] BDSTICK 0.5 L=256 theta=2.6 done elapsed=249s eta_naive=273s
+[287/600] BDSTICK 0.2 L=64 theta=2.1 done elapsed=249s eta_naive=271s
+[288/600] BDSTICK 0.2 L=64 theta=2.2 done elapsed=250s eta_naive=271s
+[289/600] BDSTICK 0.2 L=64 theta=2.3 done elapsed=251s eta_naive=270s
+[290/600] BDSTICK 0.2 L=64 theta=2.4 done elapsed=252s eta_naive=269s
+[291/600] BDSTICK 0.2 L=64 theta=2.5 done elapsed=252s eta_naive=268s
+[292/600] BDSTICK 0.2 L=64 theta=2.6 done elapsed=254s eta_naive=267s
+[293/600] BDSTICK 0.2 L=64 theta=2.7 done elapsed=255s eta_naive=267s
+[294/600] BDSTICK 0.2 L=128 theta=0.1 done elapsed=255s eta_naive=266s
+[295/600] BDSTICK 0.2 L=64 theta=2.8 done elapsed=256s eta_naive=265s
+[296/600] BDSTICK 0.2 L=128 theta=0.2 done elapsed=256s eta_naive=263s
+[297/600] BDSTICK 0.2 L=64 theta=2.9 done elapsed=256s eta_naive=261s
+[298/600] BDSTICK 0.5 L=256 theta=2.7 done elapsed=257s eta_naive=260s
+[299/600] BDSTICK 0.2 L=128 theta=0.3 done elapsed=257s eta_naive=259s
+[300/600] BDSTICK 0.2 L=64 theta=3.0 done elapsed=258s eta_naive=258s
+[301/600] BDSTICK 0.2 L=128 theta=0.4 done elapsed=258s eta_naive=256s
+[302/600] BDSTICK 0.2 L=128 theta=0.5 done elapsed=259s eta_naive=256s
+[303/600] BDSTICK 0.2 L=128 theta=0.6 done elapsed=260s eta_naive=255s
+[304/600] BDSTICK 0.2 L=128 theta=0.7 done elapsed=261s eta_naive=254s
+[305/600] BDSTICK 0.2 L=128 theta=0.8 done elapsed=262s eta_naive=253s
+[306/600] BDSTICK 0.2 L=128 theta=0.9 done elapsed=263s eta_naive=253s
+[307/600] BDSTICK 0.2 L=128 theta=1.0 done elapsed=264s eta_naive=252s
+[308/600] BDSTICK 0.2 L=128 theta=1.1 done elapsed=265s eta_naive=252s
+[309/600] BDSTICK 0.5 L=256 theta=2.8 done elapsed=266s eta_naive=250s
+[310/600] BDSTICK 0.2 L=128 theta=1.2 done elapsed=267s eta_naive=250s
+[311/600] BDSTICK 0.2 L=128 theta=1.3 done elapsed=269s eta_naive=250s
+[312/600] BDSTICK 0.2 L=128 theta=1.4 done elapsed=270s eta_naive=249s
+[313/600] BDSTICK 0.2 L=128 theta=1.5 done elapsed=273s eta_naive=250s
+[314/600] BDSTICK 0.5 L=256 theta=2.9 done elapsed=273s eta_naive=249s
+[315/600] BDSTICK 0.2 L=128 theta=1.6 done elapsed=274s eta_naive=248s
+[316/600] BDSTICK 0.2 L=128 theta=1.7 done elapsed=275s eta_naive=248s
+[317/600] BDSTICK 0.2 L=128 theta=1.8 done elapsed=277s eta_naive=247s
+[318/600] BDSTICK 0.2 L=128 theta=1.9 done elapsed=279s eta_naive=248s
+[319/600] BDSTICK 0.5 L=256 theta=3.0 done elapsed=281s eta_naive=248s
+[320/600] BDSTICK 0.2 L=128 theta=2.0 done elapsed=281s eta_naive=246s
+[321/600] BDSTICK 0.2 L=128 theta=2.1 done elapsed=284s eta_naive=247s
+[322/600] BDSTICK 0.2 L=128 theta=2.2 done elapsed=285s eta_naive=246s
+[323/600] BDSTICK 0.2 L=128 theta=2.3 done elapsed=287s eta_naive=246s
+[324/600] BDSTICK 0.2 L=256 theta=0.1 done elapsed=289s eta_naive=246s
+[325/600] BDSTICK 0.2 L=128 theta=2.4 done elapsed=289s eta_naive=245s
+[326/600] BDSTICK 0.2 L=128 theta=2.5 done elapsed=291s eta_naive=245s
+[327/600] BDSTICK 0.2 L=256 theta=0.2 done elapsed=293s eta_naive=245s
+[328/600] BDSTICK 0.2 L=128 theta=2.6 done elapsed=295s eta_naive=245s
+[329/600] BDSTICK 0.2 L=256 theta=0.3 done elapsed=295s eta_naive=243s
+[330/600] BDSTICK 0.2 L=128 theta=2.7 done elapsed=297s eta_naive=243s
+[331/600] BDSTICK 0.2 L=128 theta=2.8 done elapsed=298s eta_naive=242s
+[332/600] BDSTICK 0.2 L=256 theta=0.4 done elapsed=299s eta_naive=241s
+[333/600] BDSTICK 0.2 L=128 theta=2.9 done elapsed=301s eta_naive=241s
+[334/600] BDSTICK 0.2 L=256 theta=0.5 done elapsed=303s eta_naive=241s
+[335/600] BDSTICK 0.2 L=128 theta=3.0 done elapsed=303s eta_naive=239s
+[336/600] BDSTICK 0.2 L=256 theta=0.6 done elapsed=307s eta_naive=241s
+[337/600] BDSTICK 0.2 L=256 theta=0.7 done elapsed=310s eta_naive=242s
+[338/600] BDSTICK 0.2 L=256 theta=0.8 done elapsed=313s eta_naive=243s
+[339/600] BDSTICK 0.2 L=256 theta=0.9 done elapsed=316s eta_naive=244s
+[340/600] BDSTICK 0.2 L=256 theta=1.0 done elapsed=321s eta_naive=245s
+[341/600] BDSTICK 0.2 L=256 theta=1.1 done elapsed=325s eta_naive=246s
+[342/600] BDSTICK 0.2 L=256 theta=1.2 done elapsed=329s eta_naive=248s
+[343/600] BDSTICK 0.2 L=256 theta=1.3 done elapsed=331s eta_naive=248s
+[344/600] BDSTICK 0.2 L=256 theta=1.4 done elapsed=338s eta_naive=251s
+[345/600] BDSTICK 0.2 L=256 theta=1.5 done elapsed=344s eta_naive=254s
+[346/600] BDSTICK 0.2 L=256 theta=1.6 done elapsed=350s eta_naive=257s
+[347/600] BDSTICK 0.2 L=256 theta=1.7 done elapsed=356s eta_naive=260s
+[348/600] BDSTICK 0.2 L=256 theta=1.8 done elapsed=362s eta_naive=262s
+[349/600] BDSTICK 0.2 L=256 theta=1.9 done elapsed=370s eta_naive=266s
+[350/600] BDSTICK 0.2 L=256 theta=2.0 done elapsed=376s eta_naive=269s
+[351/600] BDSTICK 0.2 L=256 theta=2.1 done elapsed=380s eta_naive=270s
+[352/600] BDSTICK 0.2 L=256 theta=2.2 done elapsed=389s eta_naive=274s
+[353/600] BDSTICK 0.2 L=256 theta=2.3 done elapsed=399s eta_naive=279s
+[354/600] MIX 0.5 L=32 theta=0.1 done elapsed=399s eta_naive=277s
+[355/600] MIX 0.5 L=32 theta=0.2 done elapsed=399s eta_naive=275s
+[356/600] MIX 0.5 L=32 theta=0.3 done elapsed=399s eta_naive=274s
+[357/600] MIX 0.5 L=32 theta=0.4 done elapsed=399s eta_naive=272s
+[358/600] MIX 0.5 L=32 theta=0.5 done elapsed=399s eta_naive=270s
+[359/600] MIX 0.5 L=32 theta=0.6 done elapsed=400s eta_naive=268s
+[360/600] MIX 0.5 L=32 theta=0.7 done elapsed=400s eta_naive=267s
+[361/600] MIX 0.5 L=32 theta=0.8 done elapsed=400s eta_naive=265s
+[362/600] MIX 0.5 L=32 theta=0.9 done elapsed=400s eta_naive=263s
+[363/600] MIX 0.5 L=32 theta=1.0 done elapsed=401s eta_naive=262s
+[364/600] MIX 0.5 L=32 theta=1.1 done elapsed=401s eta_naive=260s
+[365/600] MIX 0.5 L=32 theta=1.2 done elapsed=401s eta_naive=258s
+[366/600] MIX 0.5 L=32 theta=1.3 done elapsed=402s eta_naive=257s
+[367/600] MIX 0.5 L=32 theta=1.4 done elapsed=402s eta_naive=255s
+[368/600] MIX 0.5 L=32 theta=1.5 done elapsed=403s eta_naive=254s
+[369/600] MIX 0.5 L=32 theta=1.6 done elapsed=403s eta_naive=252s
+[370/600] MIX 0.5 L=32 theta=1.7 done elapsed=404s eta_naive=251s
+[371/600] MIX 0.5 L=32 theta=1.8 done elapsed=404s eta_naive=249s
+[372/600] MIX 0.5 L=32 theta=1.9 done elapsed=405s eta_naive=248s
+[373/600] MIX 0.5 L=32 theta=2.0 done elapsed=405s eta_naive=247s
+[374/600] MIX 0.5 L=32 theta=2.1 done elapsed=406s eta_naive=245s
+[375/600] MIX 0.5 L=32 theta=2.2 done elapsed=406s eta_naive=244s
+[376/600] MIX 0.5 L=32 theta=2.3 done elapsed=407s eta_naive=242s
+[377/600] MIX 0.5 L=32 theta=2.4 done elapsed=408s eta_naive=241s
+[378/600] BDSTICK 0.2 L=256 theta=2.4 done elapsed=408s eta_naive=240s
+[379/600] MIX 0.5 L=32 theta=2.5 done elapsed=408s eta_naive=238s
+[380/600] MIX 0.5 L=32 theta=2.6 done elapsed=409s eta_naive=237s
+[381/600] MIX 0.5 L=32 theta=2.7 done elapsed=409s eta_naive=235s
+[382/600] MIX 0.5 L=32 theta=2.8 done elapsed=410s eta_naive=234s
+[383/600] MIX 0.5 L=32 theta=2.9 done elapsed=410s eta_naive=232s
+[384/600] MIX 0.5 L=64 theta=0.1 done elapsed=410s eta_naive=231s
+[385/600] MIX 0.5 L=64 theta=0.2 done elapsed=410s eta_naive=229s
+[386/600] MIX 0.5 L=32 theta=3.0 done elapsed=410s eta_naive=227s
+[387/600] MIX 0.5 L=64 theta=0.3 done elapsed=410s eta_naive=226s
+[388/600] MIX 0.5 L=64 theta=0.4 done elapsed=411s eta_naive=224s
+[389/600] MIX 0.5 L=64 theta=0.5 done elapsed=411s eta_naive=223s
+[390/600] MIX 0.5 L=64 theta=0.6 done elapsed=411s eta_naive=222s
+[391/600] MIX 0.5 L=64 theta=0.7 done elapsed=412s eta_naive=220s
+[392/600] MIX 0.5 L=64 theta=0.8 done elapsed=413s eta_naive=219s
+[393/600] MIX 0.5 L=64 theta=0.9 done elapsed=413s eta_naive=218s
+[394/600] MIX 0.5 L=64 theta=1.0 done elapsed=414s eta_naive=216s
+[395/600] MIX 0.5 L=64 theta=1.1 done elapsed=414s eta_naive=215s
+[396/600] BDSTICK 0.2 L=256 theta=2.5 done elapsed=414s eta_naive=213s
+[397/600] MIX 0.5 L=64 theta=1.2 done elapsed=415s eta_naive=212s
+[398/600] MIX 0.5 L=64 theta=1.3 done elapsed=416s eta_naive=211s
+[399/600] MIX 0.5 L=64 theta=1.4 done elapsed=416s eta_naive=210s
+[400/600] MIX 0.5 L=64 theta=1.5 done elapsed=417s eta_naive=208s
+[401/600] MIX 0.5 L=64 theta=1.6 done elapsed=418s eta_naive=207s
+[402/600] MIX 0.5 L=64 theta=1.7 done elapsed=418s eta_naive=206s
+[403/600] MIX 0.5 L=64 theta=1.8 done elapsed=419s eta_naive=205s
+[404/600] MIX 0.5 L=64 theta=1.9 done elapsed=420s eta_naive=204s
+[405/600] MIX 0.5 L=64 theta=2.0 done elapsed=420s eta_naive=202s
+[406/600] MIX 0.5 L=64 theta=2.1 done elapsed=421s eta_naive=201s
+[407/600] MIX 0.5 L=64 theta=2.2 done elapsed=422s eta_naive=200s
+[408/600] MIX 0.5 L=64 theta=2.3 done elapsed=423s eta_naive=199s
+[409/600] BDSTICK 0.2 L=256 theta=2.6 done elapsed=424s eta_naive=198s
+[410/600] MIX 0.5 L=64 theta=2.4 done elapsed=424s eta_naive=196s
+[411/600] MIX 0.5 L=64 theta=2.5 done elapsed=425s eta_naive=195s
+[412/600] MIX 0.5 L=64 theta=2.6 done elapsed=426s eta_naive=194s
+[413/600] MIX 0.5 L=64 theta=2.7 done elapsed=427s eta_naive=193s
+[414/600] MIX 0.5 L=64 theta=2.8 done elapsed=427s eta_naive=192s
+[415/600] MIX 0.5 L=128 theta=0.1 done elapsed=427s eta_naive=190s
+[416/600] MIX 0.5 L=128 theta=0.2 done elapsed=428s eta_naive=189s
+[417/600] MIX 0.5 L=64 theta=2.9 done elapsed=428s eta_naive=188s
+[418/600] MIX 0.5 L=128 theta=0.3 done elapsed=428s eta_naive=186s
+[419/600] MIX 0.5 L=64 theta=3.0 done elapsed=429s eta_naive=185s
+[420/600] MIX 0.5 L=128 theta=0.4 done elapsed=429s eta_naive=184s
+[421/600] MIX 0.5 L=128 theta=0.5 done elapsed=430s eta_naive=183s
+[422/600] MIX 0.5 L=128 theta=0.6 done elapsed=431s eta_naive=182s
+[423/600] MIX 0.5 L=128 theta=0.7 done elapsed=431s eta_naive=181s
+[424/600] MIX 0.5 L=128 theta=0.8 done elapsed=432s eta_naive=179s
+[425/600] MIX 0.5 L=128 theta=0.9 done elapsed=434s eta_naive=179s
+[426/600] BDSTICK 0.2 L=256 theta=2.7 done elapsed=434s eta_naive=177s
+[427/600] MIX 0.5 L=128 theta=1.0 done elapsed=435s eta_naive=176s
+[428/600] MIX 0.5 L=128 theta=1.1 done elapsed=436s eta_naive=175s
+[429/600] MIX 0.5 L=128 theta=1.2 done elapsed=437s eta_naive=174s
+[430/600] MIX 0.5 L=128 theta=1.3 done elapsed=439s eta_naive=173s
+[431/600] MIX 0.5 L=128 theta=1.4 done elapsed=439s eta_naive=172s
+[432/600] MIX 0.5 L=128 theta=1.5 done elapsed=441s eta_naive=171s
+[433/600] MIX 0.5 L=128 theta=1.6 done elapsed=442s eta_naive=171s
+[434/600] MIX 0.5 L=128 theta=1.7 done elapsed=444s eta_naive=170s
+[435/600] BDSTICK 0.2 L=256 theta=2.8 done elapsed=444s eta_naive=169s
+[436/600] MIX 0.5 L=128 theta=1.8 done elapsed=446s eta_naive=168s
+[437/600] MIX 0.5 L=128 theta=1.9 done elapsed=447s eta_naive=167s
+[438/600] MIX 0.5 L=128 theta=2.0 done elapsed=449s eta_naive=166s
+[439/600] BDSTICK 0.2 L=256 theta=2.9 done elapsed=450s eta_naive=165s
+[440/600] MIX 0.5 L=128 theta=2.1 done elapsed=451s eta_naive=164s
+[441/600] MIX 0.5 L=128 theta=2.2 done elapsed=453s eta_naive=163s
+[442/600] MIX 0.5 L=128 theta=2.3 done elapsed=453s eta_naive=162s
+[443/600] MIX 0.5 L=128 theta=2.4 done elapsed=456s eta_naive=162s
+[444/600] MIX 0.5 L=128 theta=2.5 done elapsed=456s eta_naive=160s
+[445/600] MIX 0.5 L=256 theta=0.1 done elapsed=458s eta_naive=159s
+[446/600] MIX 0.5 L=128 theta=2.6 done elapsed=459s eta_naive=158s
+[447/600] MIX 0.5 L=256 theta=0.2 done elapsed=460s eta_naive=157s
+[448/600] MIX 0.5 L=128 theta=2.7 done elapsed=460s eta_naive=156s
+[449/600] MIX 0.5 L=128 theta=2.8 done elapsed=462s eta_naive=155s
+[450/600] MIX 0.5 L=256 theta=0.3 done elapsed=462s eta_naive=154s
+[451/600] BDSTICK 0.2 L=256 theta=3.0 done elapsed=463s eta_naive=153s
+[452/600] MIX 0.5 L=128 theta=2.9 done elapsed=464s eta_naive=152s
+[453/600] MIX 0.5 L=256 theta=0.4 done elapsed=465s eta_naive=151s
+[454/600] MIX 0.5 L=128 theta=3.0 done elapsed=465s eta_naive=150s
+[455/600] MIX 0.5 L=256 theta=0.5 done elapsed=468s eta_naive=149s
+[456/600] MIX 0.5 L=256 theta=0.6 done elapsed=470s eta_naive=148s
+[457/600] MIX 0.5 L=256 theta=0.7 done elapsed=473s eta_naive=148s
+[458/600] MIX 0.5 L=256 theta=0.8 done elapsed=475s eta_naive=147s
+[459/600] MIX 0.5 L=256 theta=0.9 done elapsed=477s eta_naive=146s
+[460/600] MIX 0.5 L=256 theta=1.0 done elapsed=480s eta_naive=146s
+[461/600] MIX 0.5 L=256 theta=1.1 done elapsed=483s eta_naive=145s
+[462/600] MIX 0.5 L=256 theta=1.2 done elapsed=484s eta_naive=145s
+[463/600] MIX 0.5 L=256 theta=1.3 done elapsed=488s eta_naive=144s
+[464/600] MIX 0.5 L=256 theta=1.4 done elapsed=492s eta_naive=144s
+[465/600] MIX 0.5 L=256 theta=1.5 done elapsed=496s eta_naive=144s
+[466/600] MIX 0.5 L=256 theta=1.6 done elapsed=501s eta_naive=144s
+[467/600] MIX 0.5 L=256 theta=1.7 done elapsed=504s eta_naive=144s
+[468/600] MIX 0.5 L=256 theta=1.8 done elapsed=509s eta_naive=144s
+[469/600] MIX 0.5 L=256 theta=1.9 done elapsed=514s eta_naive=144s
+[470/600] MIX 0.5 L=256 theta=2.0 done elapsed=517s eta_naive=143s
+[471/600] MIX 0.5 L=256 theta=2.1 done elapsed=523s eta_naive=143s
+[472/600] MIX 0.5 L=256 theta=2.2 done elapsed=529s eta_naive=143s
+[473/600] MIX 0.5 L=256 theta=2.3 done elapsed=534s eta_naive=143s
+[474/600] RAND 4 L=32 theta=0.1 done elapsed=534s eta_naive=142s
+[475/600] RAND 4 L=32 theta=0.2 done elapsed=534s eta_naive=141s
+[476/600] RAND 4 L=32 theta=0.3 done elapsed=534s eta_naive=139s
+[477/600] RAND 4 L=32 theta=0.4 done elapsed=534s eta_naive=138s
+[478/600] RAND 4 L=32 theta=0.5 done elapsed=534s eta_naive=136s
+[479/600] RAND 4 L=32 theta=0.6 done elapsed=534s eta_naive=135s
+[480/600] RAND 4 L=32 theta=0.7 done elapsed=534s eta_naive=134s
+[481/600] RAND 4 L=32 theta=0.8 done elapsed=534s eta_naive=132s
+[482/600] RAND 4 L=32 theta=0.9 done elapsed=534s eta_naive=131s
+[483/600] RAND 4 L=32 theta=1.0 done elapsed=535s eta_naive=129s
+[484/600] RAND 4 L=32 theta=1.1 done elapsed=535s eta_naive=128s
+[485/600] RAND 4 L=32 theta=1.2 done elapsed=535s eta_naive=127s
+[486/600] RAND 4 L=32 theta=1.3 done elapsed=535s eta_naive=125s
+[487/600] RAND 4 L=32 theta=1.4 done elapsed=535s eta_naive=124s
+[488/600] RAND 4 L=32 theta=1.5 done elapsed=535s eta_naive=123s
+[489/600] RAND 4 L=32 theta=1.6 done elapsed=535s eta_naive=121s
+[490/600] RAND 4 L=32 theta=1.7 done elapsed=535s eta_naive=120s
+[491/600] RAND 4 L=32 theta=1.8 done elapsed=535s eta_naive=119s
+[492/600] RAND 4 L=32 theta=1.9 done elapsed=535s eta_naive=117s
+[493/600] RAND 4 L=32 theta=2.0 done elapsed=535s eta_naive=116s
+[494/600] RAND 4 L=32 theta=2.1 done elapsed=535s eta_naive=115s
+[495/600] RAND 4 L=32 theta=2.2 done elapsed=536s eta_naive=114s
+[496/600] RAND 4 L=32 theta=2.3 done elapsed=536s eta_naive=112s
+[497/600] RAND 4 L=32 theta=2.4 done elapsed=536s eta_naive=111s
+[498/600] RAND 4 L=32 theta=2.5 done elapsed=536s eta_naive=110s
+[499/600] RAND 4 L=32 theta=2.6 done elapsed=536s eta_naive=108s
+[500/600] RAND 4 L=32 theta=2.7 done elapsed=536s eta_naive=107s
+[501/600] RAND 4 L=32 theta=2.8 done elapsed=536s eta_naive=106s
+[502/600] RAND 4 L=32 theta=2.9 done elapsed=536s eta_naive=105s
+[503/600] RAND 4 L=32 theta=3.0 done elapsed=536s eta_naive=103s
+[504/600] RAND 4 L=64 theta=0.1 done elapsed=536s eta_naive=102s
+[505/600] RAND 4 L=64 theta=0.2 done elapsed=536s eta_naive=101s
+[506/600] RAND 4 L=64 theta=0.3 done elapsed=537s eta_naive=100s
+[507/600] RAND 4 L=64 theta=0.4 done elapsed=537s eta_naive=98s
+[508/600] RAND 4 L=64 theta=0.5 done elapsed=537s eta_naive=97s
+[509/600] RAND 4 L=64 theta=0.6 done elapsed=537s eta_naive=96s
+[510/600] RAND 4 L=64 theta=0.7 done elapsed=537s eta_naive=95s
+[511/600] RAND 4 L=64 theta=0.8 done elapsed=537s eta_naive=94s
+[512/600] RAND 4 L=64 theta=0.9 done elapsed=537s eta_naive=92s
+[513/600] RAND 4 L=64 theta=1.0 done elapsed=537s eta_naive=91s
+[514/600] RAND 4 L=64 theta=1.1 done elapsed=538s eta_naive=90s
+[515/600] RAND 4 L=64 theta=1.2 done elapsed=538s eta_naive=89s
+[516/600] RAND 4 L=64 theta=1.3 done elapsed=538s eta_naive=88s
+[517/600] RAND 4 L=64 theta=1.4 done elapsed=538s eta_naive=86s
+[518/600] RAND 4 L=64 theta=1.5 done elapsed=538s eta_naive=85s
+[519/600] RAND 4 L=64 theta=1.6 done elapsed=538s eta_naive=84s
+[520/600] RAND 4 L=64 theta=1.7 done elapsed=539s eta_naive=83s
+[521/600] RAND 4 L=64 theta=1.8 done elapsed=539s eta_naive=82s
+[522/600] RAND 4 L=64 theta=1.9 done elapsed=539s eta_naive=81s
+[523/600] RAND 4 L=64 theta=2.0 done elapsed=539s eta_naive=79s
+[524/600] RAND 4 L=64 theta=2.1 done elapsed=540s eta_naive=78s
+[525/600] RAND 4 L=64 theta=2.2 done elapsed=540s eta_naive=77s
+[526/600] MIX 0.5 L=256 theta=2.4 done elapsed=540s eta_naive=76s
+[527/600] RAND 4 L=64 theta=2.3 done elapsed=540s eta_naive=75s
+[528/600] RAND 4 L=64 theta=2.4 done elapsed=540s eta_naive=74s
+[529/600] RAND 4 L=64 theta=2.5 done elapsed=540s eta_naive=73s
+[530/600] RAND 4 L=64 theta=2.6 done elapsed=541s eta_naive=71s
+[531/600] RAND 4 L=64 theta=2.7 done elapsed=541s eta_naive=70s
+[532/600] RAND 4 L=64 theta=2.8 done elapsed=541s eta_naive=69s
+[533/600] RAND 4 L=64 theta=2.9 done elapsed=541s eta_naive=68s
+[534/600] RAND 4 L=128 theta=0.1 done elapsed=541s eta_naive=67s
+[535/600] RAND 4 L=64 theta=3.0 done elapsed=541s eta_naive=66s
+[536/600] RAND 4 L=128 theta=0.2 done elapsed=541s eta_naive=65s
+[537/600] RAND 4 L=128 theta=0.3 done elapsed=541s eta_naive=64s
+[538/600] RAND 4 L=128 theta=0.4 done elapsed=542s eta_naive=62s
+[539/600] RAND 4 L=128 theta=0.5 done elapsed=542s eta_naive=61s
+[540/600] RAND 4 L=128 theta=0.6 done elapsed=542s eta_naive=60s
+[541/600] RAND 4 L=128 theta=0.7 done elapsed=542s eta_naive=59s
+[542/600] RAND 4 L=128 theta=0.8 done elapsed=542s eta_naive=58s
+[543/600] RAND 4 L=128 theta=0.9 done elapsed=542s eta_naive=57s
+[544/600] RAND 4 L=128 theta=1.0 done elapsed=543s eta_naive=56s
+[545/600] RAND 4 L=128 theta=1.1 done elapsed=543s eta_naive=55s
+[546/600] RAND 4 L=128 theta=1.2 done elapsed=543s eta_naive=54s
+[547/600] RAND 4 L=128 theta=1.3 done elapsed=543s eta_naive=53s
+[548/600] RAND 4 L=128 theta=1.4 done elapsed=544s eta_naive=52s
+[549/600] RAND 4 L=128 theta=1.5 done elapsed=544s eta_naive=51s
+[550/600] MIX 0.5 L=256 theta=2.5 done elapsed=544s eta_naive=49s
+[551/600] RAND 4 L=128 theta=1.6 done elapsed=544s eta_naive=48s
+[552/600] RAND 4 L=128 theta=1.7 done elapsed=545s eta_naive=47s
+[553/600] RAND 4 L=128 theta=1.8 done elapsed=545s eta_naive=46s
+[554/600] RAND 4 L=128 theta=1.9 done elapsed=545s eta_naive=45s
+[555/600] RAND 4 L=128 theta=2.0 done elapsed=546s eta_naive=44s
+[556/600] RAND 4 L=128 theta=2.1 done elapsed=546s eta_naive=43s
+[557/600] RAND 4 L=128 theta=2.2 done elapsed=546s eta_naive=42s
+[558/600] RAND 4 L=128 theta=2.3 done elapsed=546s eta_naive=41s
+[559/600] RAND 4 L=128 theta=2.4 done elapsed=547s eta_naive=40s
+[560/600] RAND 4 L=128 theta=2.5 done elapsed=547s eta_naive=39s
+[561/600] RAND 4 L=128 theta=2.6 done elapsed=547s eta_naive=38s
+[562/600] RAND 4 L=128 theta=2.7 done elapsed=548s eta_naive=37s
+[563/600] RAND 4 L=128 theta=2.8 done elapsed=548s eta_naive=36s
+[564/600] RAND 4 L=128 theta=2.9 done elapsed=548s eta_naive=35s
+[565/600] RAND 4 L=256 theta=0.1 done elapsed=549s eta_naive=34s
+[566/600] RAND 4 L=128 theta=3.0 done elapsed=549s eta_naive=33s
+[567/600] RAND 4 L=256 theta=0.2 done elapsed=549s eta_naive=32s
+[568/600] RAND 4 L=256 theta=0.3 done elapsed=549s eta_naive=31s
+[569/600] RAND 4 L=256 theta=0.4 done elapsed=550s eta_naive=30s
+[570/600] RAND 4 L=256 theta=0.5 done elapsed=550s eta_naive=29s
+[571/600] RAND 4 L=256 theta=0.6 done elapsed=551s eta_naive=28s
+[572/600] RAND 4 L=256 theta=0.7 done elapsed=551s eta_naive=27s
+[573/600] MIX 0.5 L=256 theta=2.6 done elapsed=551s eta_naive=26s
+[574/600] RAND 4 L=256 theta=0.8 done elapsed=551s eta_naive=25s
+[575/600] RAND 4 L=256 theta=0.9 done elapsed=552s eta_naive=24s
+[576/600] RAND 4 L=256 theta=1.0 done elapsed=553s eta_naive=23s
+[577/600] RAND 4 L=256 theta=1.1 done elapsed=553s eta_naive=22s
+[578/600] RAND 4 L=256 theta=1.2 done elapsed=553s eta_naive=21s
+[579/600] RAND 4 L=256 theta=1.3 done elapsed=554s eta_naive=20s
+[580/600] RAND 4 L=256 theta=1.4 done elapsed=555s eta_naive=19s
+[581/600] RAND 4 L=256 theta=1.5 done elapsed=555s eta_naive=18s
+[582/600] RAND 4 L=256 theta=1.6 done elapsed=556s eta_naive=17s
+[583/600] RAND 4 L=256 theta=1.7 done elapsed=557s eta_naive=16s
+[584/600] RAND 4 L=256 theta=1.8 done elapsed=557s eta_naive=15s
+[585/600] MIX 0.5 L=256 theta=2.7 done elapsed=558s eta_naive=14s
+[586/600] RAND 4 L=256 theta=1.9 done elapsed=558s eta_naive=13s
+[587/600] RAND 4 L=256 theta=2.0 done elapsed=559s eta_naive=12s
+[588/600] RAND 4 L=256 theta=2.1 done elapsed=560s eta_naive=11s
+[589/600] RAND 4 L=256 theta=2.2 done elapsed=561s eta_naive=10s
+[590/600] RAND 4 L=256 theta=2.3 done elapsed=561s eta_naive=10s
+[591/600] MIX 0.5 L=256 theta=2.8 done elapsed=561s eta_naive=9s
+[592/600] RAND 4 L=256 theta=2.4 done elapsed=562s eta_naive=8s
+[593/600] RAND 4 L=256 theta=2.5 done elapsed=562s eta_naive=7s
+[594/600] RAND 4 L=256 theta=2.6 done elapsed=564s eta_naive=6s
+[595/600] RAND 4 L=256 theta=2.7 done elapsed=565s eta_naive=5s
+[596/600] RAND 4 L=256 theta=2.8 done elapsed=565s eta_naive=4s
+[597/600] RAND 4 L=256 theta=2.9 done elapsed=565s eta_naive=3s
+[598/600] RAND 4 L=256 theta=3.0 done elapsed=566s eta_naive=2s
+[599/600] MIX 0.5 L=256 theta=2.9 done elapsed=568s eta_naive=1s
+[600/600] MIX 0.5 L=256 theta=3.0 done elapsed=571s eta_naive=0s
+Done. Experiment 20 results written to /Users/sm16/Desktop/MS/Ising/exp20_growth_rule_fingerprint/data/raw_results.csv

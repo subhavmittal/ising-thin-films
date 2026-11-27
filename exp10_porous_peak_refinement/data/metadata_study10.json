@@ -1,0 +1,44 @@
+{
+  "J": 1.0,
+  "K": 1.0,
+  "R_VALUES": [
+    0.125,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "L_VALUES": [
+    128,
+    256,
+    512
+  ],
+  "T_STAR_COARSE": {
+    "0.125,128": 0.9842,
+    "0.125,256": 1.2119,
+    "0.125,512": 1.2189,
+    "0.2,128": 1.2061,
+    "0.2,256": 1.2483,
+    "0.2,512": 1.2621,
+    "0.3,128": 1.3378,
+    "0.3,256": 1.3736,
+    "0.3,512": 1.3765,
+    "0.5,128": 1.3871,
+    "0.5,256": 1.3803,
+    "0.5,512": 1.3844
+  },
+  "WINDOW_HALF": 0.4,
+  "N_FINE": 31,
+  "N_REPLICAS": 30,
+  "EQ_SWEEPS": 300,
+  "MEASURE_SWEEPS": 1000,
+  "MC_MASTER_SEED": 20261012,
+  "purpose": "Experiment 10: fine per-(r,L) T-grid refinement of exp7's porous-film susceptibility peaks, applying exp9's clean-strip fix to the actual disordered system. Reuses exp7/exp6's exact quenched deposition geometries (see geometry_seeds.py) -- only the T-grid resolution changes.",
+  "boundary_conditions": "periodic (lateral), open (height)",
+  "interactions": "NNN (8-neighbor, king-move)",
+  "deposition": "ballistic, multilayer (n_layers = round(r*L)), same rule as exp5-exp7",
+  "update_rule": "Swendsen-Wang (Fortuin-Kasteleyn cluster), same as exp5-exp7",
+  "replica_convention": "each replica = independent deposition geometry, measured across all T",
+  "aspect_ratio_definition": "r = n_layers / L; actual_height measured post-hoc per geometry",
+  "geometry_reuse": "geom_seed per (r,L,replica) replayed from the exact same SeedSequence(...).spawn(...) calls exp6/exp7 used -- see geometry_seeds.py's docstring for the per-r source mapping",
+  "parallelization": "process pool over (r,L,replica) units; identical math to serial, just faster wall-clock; units submitted largest-N first to keep all workers busy until the end"
+}

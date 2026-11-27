@@ -1,0 +1,194 @@
+{
+  "primary_separation_vs_BD": {
+    "128": {
+      "BDSTICK 0.5": {
+        "max_z": 8.552757974149026,
+        "median_rel_diff": 0.13422275867236352
+      },
+      "BDSTICK 0.2": {
+        "max_z": 12.106835799912705,
+        "median_rel_diff": 0.43338412676988236
+      },
+      "MIX 0.5": {
+        "max_z": 7.026964072761885,
+        "median_rel_diff": 0.22195216265716797
+      },
+      "RAND 4": {
+        "max_z": 7.694341196977453,
+        "median_rel_diff": 0.4143487554327408
+      }
+    },
+    "256": {
+      "BDSTICK 0.5": {
+        "max_z": 9.78681722362683,
+        "median_rel_diff": 0.3671760492603949
+      },
+      "BDSTICK 0.2": {
+        "max_z": 12.098059561300325,
+        "median_rel_diff": 0.6647052507504315
+      },
+      "MIX 0.5": {
+        "max_z": 10.051016603125971,
+        "median_rel_diff": 0.39169504463319155
+      },
+      "RAND 4": {
+        "max_z": 14.79582868952526,
+        "median_rel_diff": 0.612521597122922
+      }
+    }
+  },
+  "universality_rescale_onto_BD": {
+    "BD": {
+      "b": 1.0,
+      "rms_log_residual": 0.0
+    },
+    "BDSTICK 0.5": {
+      "b": 0.99,
+      "rms_log_residual": 0.15582157980988123
+    },
+    "BDSTICK 0.2": {
+      "b": 0.94,
+      "rms_log_residual": 1.4262204929391629
+    },
+    "MIX 0.5": {
+      "b": 0.97,
+      "rms_log_residual": 0.6148293582118314
+    },
+    "RAND 4": {
+      "b": 0.985,
+      "rms_log_residual": 2.0707546158016723
+    }
+  },
+  "S_prime_peak": {
+    "BD": {
+      "32": {
+        "theta_star": 1.3,
+        "at_grid_edge": false,
+        "P": 0.4387753568745304,
+        "density": 0.674624187781241
+      },
+      "64": {
+        "theta_star": 1.4,
+        "at_grid_edge": false,
+        "P": 0.37347750261597484,
+        "density": 0.6556617211092748
+      },
+      "128": {
+        "theta_star": 1.5,
+        "at_grid_edge": false,
+        "P": 0.3966520182291666,
+        "density": 0.6381501249439647
+      },
+      "256": {
+        "theta_star": 1.5,
+        "at_grid_edge": false,
+        "P": 0.20976165771484376,
+        "density": 0.6380584565075066
+      }
+    },
+    "BDSTICK 0.5": {
+      "32": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.491591796875,
+        "density": 0.8571291187137839
+      },
+      "64": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.306513671875,
+        "density": 0.8550092367324137
+      },
+      "128": {
+        "theta_star": 1.1,
+        "at_grid_edge": false,
+        "P": 0.4333264898457441,
+        "density": 0.837005601320387
+      },
+      "256": {
+        "theta_star": 1.1,
+        "at_grid_edge": false,
+        "P": 0.2532308225828825,
+        "density": 0.8371102982827451
+      }
+    },
+    "BDSTICK 0.2": {
+      "32": {
+        "theta_star": 0.8,
+        "at_grid_edge": false,
+        "P": 0.36708180708180715,
+        "density": 0.9544544135916873
+      },
+      "64": {
+        "theta_star": 0.9,
+        "at_grid_edge": false,
+        "P": 0.387550189907759,
+        "density": 0.9455125253071539
+      },
+      "128": {
+        "theta_star": 0.9,
+        "at_grid_edge": false,
+        "P": 0.23295944662959445,
+        "density": 0.9462375101139222
+      },
+      "256": {
+        "theta_star": 0.9,
+        "at_grid_edge": false,
+        "P": 0.09400223797090637,
+        "density": 0.9460032281702061
+      }
+    },
+    "MIX 0.5": {
+      "32": {
+        "theta_star": 0.9,
+        "at_grid_edge": false,
+        "P": 0.3703796095444685,
+        "density": 0.8831466030882592
+      },
+      "64": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.37752685546875,
+        "density": 0.8688827770267145
+      },
+      "128": {
+        "theta_star": 1.0,
+        "at_grid_edge": false,
+        "P": 0.174783935546875,
+        "density": 0.8690721446827306
+      },
+      "256": {
+        "theta_star": 1.1,
+        "at_grid_edge": false,
+        "P": 0.5389945900957137,
+        "density": 0.8549542367623941
+      }
+    },
+    "RAND 4": {
+      "32": {
+        "theta_star": 1.4,
+        "at_grid_edge": false,
+        "P": 0.2044134621464079,
+        "density": 0.566199051175575
+      },
+      "64": {
+        "theta_star": 1.5,
+        "at_grid_edge": false,
+        "P": 0.2536816630462814,
+        "density": 0.5796705235306114
+      },
+      "128": {
+        "theta_star": 1.5,
+        "at_grid_edge": false,
+        "P": 0.1123043167026932,
+        "density": 0.5797856837005242
+      },
+      "256": {
+        "theta_star": 1.6,
+        "at_grid_edge": false,
+        "P": 0.5868369546677725,
+        "density": 0.5938367505052015
+      }
+    }
+  }
+}

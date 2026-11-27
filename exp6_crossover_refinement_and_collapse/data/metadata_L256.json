@@ -1,0 +1,43 @@
+{
+  "J": 1.0,
+  "K": 1.0,
+  "R_VALUES": [
+    0.5,
+    1,
+    2
+  ],
+  "L": 256,
+  "T_VALUES": [
+    0.4,
+    0.5368421052631579,
+    0.6736842105263159,
+    0.8105263157894738,
+    0.9473684210526316,
+    1.0842105263157895,
+    1.2210526315789476,
+    1.3578947368421055,
+    1.4947368421052634,
+    1.6315789473684212,
+    1.7684210526315791,
+    1.905263157894737,
+    2.042105263157895,
+    2.1789473684210527,
+    2.3157894736842106,
+    2.4526315789473685,
+    2.5894736842105264,
+    2.7263157894736842,
+    2.863157894736842,
+    3.0
+  ],
+  "N_REPLICAS": 5,
+  "EQ_SWEEPS": 300,
+  "MEASURE_SWEEPS": 1000,
+  "MASTER_SEED": 20260809,
+  "purpose": "Experiment 6 part B: L=256 extension at r=0.5,1,2 (exp5's confirmed transition-like aspect ratios), narrow T grid around exp5's fitted peak locations, to test whether the susceptibility peak keeps growing with L or starts to saturate",
+  "boundary_conditions": "periodic (lateral), open (height)",
+  "interactions": "NNN (8-neighbor, king-move)",
+  "deposition": "ballistic, multilayer (n_layers = round(r*L)), same rule as exp5",
+  "update_rule": "Swendsen-Wang (Fortuin-Kasteleyn cluster), same as exp5",
+  "replica_convention": "each replica = independent deposition geometry, measured across all T",
+  "note": "T grid intentionally narrower than exp5's broad [0.2,10.0] scan -- targeted around exp5's fitted peak locations (T_c(fit)=1.33,1.24,1.16 for r=0.5,1,2) since exp5 already established this is where to look, and N=r*L^2 here is up to 4x exp5's largest point."
+}

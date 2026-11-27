@@ -1,0 +1,55 @@
+{
+  "MASTER_SEED": 20261012,
+  "rules": [
+    [
+      "BD",
+      "BD",
+      null
+    ],
+    [
+      "BDSTICK 0.5",
+      "BDSTICK",
+      0.5
+    ],
+    [
+      "BDSTICK 0.2",
+      "BDSTICK",
+      0.2
+    ],
+    [
+      "MIX 0.5",
+      "MIX",
+      0.5
+    ],
+    [
+      "RAND 4",
+      "RAND",
+      4
+    ]
+  ],
+  "thetas": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "Ls": [
+    16,
+    32
+  ],
+  "nrep": 3,
+  "fields": [
+    "N",
+    "mean_height",
+    "max_height",
+    "density",
+    "porosity",
+    "P",
+    "S_prime",
+    "sum_s2_over_N",
+    "clusters_per_site"
+  ],
+  "N_BINS": 40,
+  "seed_order": "units in (rule, L, theta) order, nrep consecutive seeds per unit",
+  "bond_graph": "NN, lateral periodic, height open, substrate non-magnetic"
+}

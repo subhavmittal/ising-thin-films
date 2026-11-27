@@ -1,0 +1,35 @@
+V1 L=64 N=1216 H=41 bonds=2594 classes=[317, 312, 302, 285] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V1 L=64 N=1216 H=46 bonds=2606 classes=[297, 321, 293, 305] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V1 L=64 N=1216 H=44 bonds=2660 classes=[302, 310, 306, 298] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V1 L=128 N=4864 H=83 bonds=10714 classes=[1239, 1241, 1181, 1203] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V1 L=128 N=4864 H=86 bonds=10577 classes=[1261, 1188, 1202, 1213] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V1 L=128 N=4864 H=85 bonds=10400 classes=[1237, 1243, 1204, 1180] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V1 L=256 N=19712 H=171 bonds=42816 classes=[4932, 4965, 4876, 4939] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V1 L=256 N=19712 H=172 bonds=42690 classes=[4960, 4992, 4932, 4828] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V1 L=256 N=19712 H=171 bonds=42688 classes=[4948, 5022, 4835, 4907] intra-class bonds=0  |E_engine-E_ising_mc|max=0.0e+00
+V2a frozen geometry L=6 n_layers=3 N=18 H=6 bonds=31
+    occupancy (top row = highest):
+    .#...#
+    ##...#
+    #.....
+    #..###
+    .##.#.
+    ###.##
+V2a T=0.6523 B=+0.30  exact m=+0.99966 E=-2.02141 | fast m=+0.99966+/-0.00000 (+0.9s) E=-2.02141+/-0.00001 (+0.4s) | ising_mc m=+0.99967+/-0.00001 (+1.3s) E=-2.02143+/-0.00003 (-0.7s)
+V2a T=1.1089 B=-0.15  exact m=-0.96130 E=-1.83446 | fast m=-0.95846+/-0.00455 (+0.6s) E=-1.83390+/-0.00084 (+0.7s) | ising_mc m=-0.94799+/-0.01887 (+0.7s) E=-1.83146+/-0.00358 (+0.8s)
+V2a T=1.3046 B=+0.20  exact m=+0.94981 E=-1.84958 | fast m=+0.94685+/-0.00193 (-1.5s) E=-1.84830+/-0.00055 (+2.3s) | ising_mc m=+0.94860+/-0.00910 (-0.1s) E=-1.85027+/-0.00292 (-0.2s)
+V2a T=1.9569 B=+0.50  exact m=+0.89835 E=-1.97229 | fast m=+0.89846+/-0.00030 (+0.4s) E=-1.97228+/-0.00044 (+0.0s) | ising_mc m=+0.89891+/-0.00087 (+0.6s) E=-1.97303+/-0.00092 (-0.8s)
+V2a T=1.9569 B=+0.00  exact m=+0.00000 E=-1.27413 | fast m=+0.00318+/-0.00265 (+1.2s) E=-1.27299+/-0.00044 (+2.6s) | ising_mc m=-0.00745+/-0.00450 (-1.7s) E=-1.27405+/-0.00199 (+0.0s)
+V2b frozen geometry L=32 r=0.3 N=320 H=24 bonds=649
+V2b T=1.9569 B=+0.30  fast m=0.86784+/-0.00027 | SW+ghost m=0.86724+/-0.00036 (z=+1.32) | ising_mc m=0.86910+/-0.00049 (z=-2.27)
+V2b T=1.5655 B=+0.10  fast m=0.85611+/-0.00174 | SW+ghost m=0.85610+/-0.00048 (z=+0.01) | ising_mc m=0.86435+/-0.00338 (z=-2.16)
+V2b T=1.1089 B=+0.30  fast m=0.98121+/-0.00006 | SW+ghost m=0.98121+/-0.00012 (z=+0.01) | ising_mc m=0.98123+/-0.00018 (z=-0.10)
+V3 clean NN L=40 T=1.5 sweeps/step=   1  exp8 engine 3.5759+/-0.0507 | this engine 2-col fixed 3.5905+/-0.0445 (z=+0.22) | this engine 4-col random (production) 3.9858+/-0.0269 | exp8 README 1 seed 3.53
+V3 clean NN L=40 T=3.5 sweeps/step=   1  exp8 engine 0.1199+/-0.0062 | this engine 2-col fixed 0.0942+/-0.0100 (z=-2.18) | this engine 4-col random (production) 0.2393+/-0.0107 | exp8 README 1 seed 0.126
+V3 clean NN L=40 T=1.5 sweeps/step=   5  exp8 engine 2.1674+/-0.0167 | this engine 2-col fixed 2.2047+/-0.0332 (z=+1.00) | this engine 4-col random (production) 2.4023+/-0.0490 | exp8 README 1 seed 2.13
+V3 clean NN L=40 T=3.5 sweeps/step=   5  exp8 engine 0.0268+/-0.0060 | this engine 2-col fixed 0.0180+/-0.0048 (z=-1.15) | this engine 4-col random (production) 0.0203+/-0.0033 | exp8 README 1 seed 0.047
+V3 clean NN L=40 T=1.5 sweeps/step=  20  exp8 engine 1.4436+/-0.0380 | this engine 2-col fixed 1.4929+/-0.0191 (z=+1.16) | this engine 4-col random (production) 1.6339+/-0.0426 | exp8 README 1 seed 1.43
+V3 clean NN L=40 T=3.5 sweeps/step=  20  exp8 engine 0.0199+/-0.0039 | this engine 2-col fixed 0.0085+/-0.0023 (z=-2.51) | this engine 4-col random (production) 0.0195+/-0.0061 | exp8 README 1 seed 0.031
+V3 clean NN L=40 T=1.5 sweeps/step= 100  exp8 engine 1.0381+/-0.0444 | this engine 2-col fixed 1.0323+/-0.0455 (z=-0.09) | this engine 4-col random (production) 1.1706+/-0.0181 | exp8 README 1 seed 0.96
+V3 clean NN L=40 T=3.5 sweeps/step= 100  exp8 engine 0.0114+/-0.0031 | this engine 2-col fixed 0.0244+/-0.0053 (z=+2.13) | this engine 4-col random (production) 0.0187+/-0.0059 | exp8 README 1 seed 0.003
+Done. validation written to data/validation_results.json in 1464s

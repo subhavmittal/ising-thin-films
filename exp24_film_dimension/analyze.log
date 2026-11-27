@@ -1,0 +1,98 @@
+master seed 20261124
+
+== Bulk density (window mean), mean +- SEM over replicas ==
+BD2D L=  256 n=20  rho_bulk=0.4728+-0.0011 (sd 0.0050) lower/upper half 0.4748+-0.0016 / 0.4708+-0.0013  whole film 0.4792  <h>=267.1 W=6.35 window=202 rows
+BD2D L= 1024 n=20  rho_bulk=0.4704+-0.0004 (sd 0.0017) lower/upper half 0.4716+-0.0005 / 0.4692+-0.0005  whole film 0.4718  <h>=1085.2 W=11.00 window=998 rows
+BD2D L= 4096 n=20  rho_bulk=0.4690+-0.0001 (sd 0.0005) lower/upper half 0.4698+-0.0001 / 0.4682+-0.0001  whole film 0.4694  <h>=4363.2 W=15.50 window=4252 rows
+BD3D L=   64 n=10  rho_bulk=0.3058+-0.0014 (sd 0.0046) lower/upper half 0.3075+-0.0019 / 0.3041+-0.0012  whole film 0.3115  <h>=205.5 W=4.80 window=153 rows
+BD3D L=  128 n=10  rho_bulk=0.3036+-0.0005 (sd 0.0015) lower/upper half 0.3047+-0.0004 / 0.3025+-0.0006  whole film 0.3069  <h>=417.0 W=4.96 window=360 rows
+
+== Row density vs height y (octave bins; mean +- SEM over replicas) ==
+BD2D L=256: [0,1):0.5961+-0.0057 [1,2):0.5664+-0.0050 [2,4):0.5393+-0.0064 [4,8):0.5204+-0.0039 [8,16):0.5000+-0.0033 [16,32):0.4869+-0.0032 [32,64):0.4800+-0.0026 [64,128):0.4727+-0.0018
+BD2D L=1024: [0,1):0.5961+-0.0031 [1,2):0.5649+-0.0039 [2,4):0.5361+-0.0028 [4,8):0.5161+-0.0019 [8,16):0.4965+-0.0021 [16,32):0.4875+-0.0015 [32,64):0.4786+-0.0013 [64,128):0.4755+-0.0008 [128,256):0.4718+-0.0008 [256,512):0.4699+-0.0006
+BD2D L=4096: [0,1):0.5956+-0.0015 [1,2):0.5628+-0.0015 [2,4):0.5361+-0.0016 [4,8):0.5152+-0.0013 [8,16):0.5007+-0.0008 [16,32):0.4864+-0.0009 [32,64):0.4799+-0.0007 [64,128):0.4756+-0.0005 [128,256):0.4723+-0.0004 [256,512):0.4709+-0.0003 [512,1024):0.4693+-0.0003 [1024,2048):0.4689+-0.0002 [2048,4096):0.4682+-0.0002
+BD3D L=64: [0,1):0.4410+-0.0028 [1,2):0.3868+-0.0028 [2,4):0.3542+-0.0030 [4,8):0.3361+-0.0023 [8,16):0.3211+-0.0017 [16,32):0.3149+-0.0022 [32,64):0.3066+-0.0020 [64,128):0.3045+-0.0018
+BD3D L=128: [0,1):0.4386+-0.0014 [1,2):0.3890+-0.0017 [2,4):0.3573+-0.0013 [4,8):0.3365+-0.0008 [8,16):0.3222+-0.0007 [16,32):0.3118+-0.0009 [32,64):0.3085+-0.0005 [64,128):0.3041+-0.0007 [128,256):0.3019+-0.0008
+
+== Fits to the height profile rho(y), y >= y_lo, log-binned (largest L) ==
+BD2D L=4096 rho_inf + A y^-2/3     params=[0.46752 0.16022] +- [0.00011 0.00597]  chi2/dof=0.87
+BD2D L=4096 rho_inf + A y^-q       params=[0.46748 0.15479 0.65786] +- [0.00027 0.03563 0.05807]  chi2/dof=0.91
+BD2D L=4096 A y^-(2-D) [fractal]   params=[0.48288 0.00398] +- [0.00055 0.00016]  chi2/dof=6.21
+BD3D L=128 rho_inf + A y^-2/3     params=[0.29995 0.09568] +- [0.00038 0.00443]  chi2/dof=0.99
+BD3D L=128 rho_inf + A y^-q       params=[0.29837 0.07132 0.53201] +- [0.00183 0.01778 0.1206 ]  chi2/dof=0.97
+BD3D L=128 A y^-(2-D) [fractal]   params=[0.32521 0.01367] +- [0.00092 0.00065]  chi2/dof=2.00
+
+== Two-point function G(r) of the bulk occupancy (mean over replicas) ==
+BD2D L=256: G_lat(1..3)=[0.16  0.054 0.011]  G_height(1..3)=[0.351 0.151 0.064]  |G|<0.01 from r_lat=4, r_height=5
+BD2D L=1024: G_lat(1..3)=[0.166 0.058 0.014]  G_height(1..3)=[0.353 0.154 0.067]  |G|<0.01 from r_lat=4, r_height=5
+BD2D L=4096: G_lat(1..3)=[0.167 0.059 0.015]  G_height(1..3)=[0.354 0.155 0.068]  |G|<0.01 from r_lat=4, r_height=5
+RAND2D L=4096: G_lat(1..3)=[0. 0. 0.]  G_height(1..3)=[ 0. -0. -0.]  |G|<0.01 from r_lat=1, r_height=1
+BD3D L=64: G_lat(1..3)=[0.165 0.052 0.017]  G_height(1..3)=[0.244 0.062 0.008]  |G|<0.01 from r_lat=4, r_height=3
+BD3D L=128: G_lat(1..3)=[0.167 0.053 0.018]  G_height(1..3)=[0.246 0.063 0.008]  |G|<0.01 from r_lat=4, r_height=3
+
+== Fitted dimensions (per-replica fits, mean +- SEM); l range in brackets ==
+BD2D   L=  256 n=20 [16,48]  D_box=2.00000+-0.00000  D_sandbox=1.98667+-0.00081  top decade [16,48] D_sandbox=1.98667+-0.00081  l_x(box,+-0.05)=4.9  l_x(sandbox)=13.9  every box full for l>=12
+BD2D   L= 1024 n=20 [16,192]  D_box=2.00000+-0.00000  D_sandbox=1.99366+-0.00011  top decade [16,192] D_sandbox=1.99366+-0.00011  l_x(box,+-0.05)=6.9  l_x(sandbox)=13.9  every box full for l>=16
+BD2D   L= 4096 n=20 [16,1024]  D_box=2.00000+-0.00000  D_sandbox=1.99681+-0.00002  top decade [64,1024] D_sandbox=1.99927+-0.00003  l_x(box,+-0.05)=6.9  l_x(sandbox)=13.9  every box full for l>=24
+RAND2D L=  256 n=20 [16,48]  D_box=2.00000+-0.00000  D_sandbox=1.99674+-0.00028  top decade [16,48] D_sandbox=1.99674+-0.00028  l_x(box,+-0.05)=3.5  l_x(sandbox)=6.9  every box full for l>=6
+RAND2D L= 1024 n=20 [16,192]  D_box=2.00000+-0.00000  D_sandbox=1.99851+-0.00003  top decade [16,192] D_sandbox=1.99851+-0.00003  l_x(box,+-0.05)=3.5  l_x(sandbox)=6.9  every box full for l>=6
+RAND2D L= 4096 n=20 [16,1024]  D_box=2.00000+-0.00000  D_sandbox=1.99933+-0.00001  top decade [64,1024] D_sandbox=1.99993+-0.00001  l_x(box,+-0.05)=3.5  l_x(sandbox)=6.9  every box full for l>=6
+PERC2D L= 2048 n=10 [4,128]  D_box=1.86750+-0.00310  D_sandbox=1.88315+-0.00138  top decade [8,128] D_sandbox=1.88841+-0.00172  l_x(box,+-0.05)=nan  l_x(sandbox)=nan  every box full for l>=nan
+CARPET L= 2187 n= 1 [3,729]  D_box=1.89279+-nan  D_sandbox=1.88751+-nan  top decade [45,729] D_sandbox=1.88142+-nan  l_x(box,+-0.05)=nan  l_x(sandbox)=nan  every box full for l>=512
+BD3D   L=   64 n=10 [8,16]  D_box=3.00000+-0.00000  D_sandbox=2.97017+-0.00097  top decade [8,16] D_sandbox=2.97017+-0.00097  l_x(box,+-0.05)=3.5  l_x(sandbox)=9.8  every box full for l>=6
+BD3D   L=  128 n=10 [8,32]  D_box=3.00000+-0.00000  D_sandbox=2.98181+-0.00030  top decade [8,32] D_sandbox=2.98181+-0.00030  l_x(box,+-0.05)=4.9  l_x(sandbox)=9.8  every box full for l>=6
+RAND3D L=   64 n=10 [8,16]  D_box=3.00000+-0.00000  D_sandbox=2.99427+-0.00016  top decade [8,16] D_sandbox=2.99427+-0.00016  l_x(box,+-0.05)=3.5  l_x(sandbox)=6.9  every box full for l>=4
+RAND3D L=  128 n=10 [8,32]  D_box=3.00000+-0.00000  D_sandbox=2.99706+-0.00005  top decade [8,32] D_sandbox=2.99706+-0.00005  l_x(box,+-0.05)=3.5  l_x(sandbox)=6.9  every box full for l>=4
+CARPET generic-l grid box fit [3,729]: D=1.8908  (exact 1.8928)
+exact: carpet 1.8928, percolation 1.8958
+
+== Empty-box probability P_empty(l), pooled over replicas ==
+BD2D L=256: l=1:5.27e-01  l=2:1.92e-01  l=3:6.36e-02  l=4:2.04e-02  l=6:1.47e-03  l=8:1.26e-04  l=12:0.00e+00  l=16:0.00e+00  l=24:0.00e+00
+BD2D L=1024: l=1:5.30e-01  l=2:1.97e-01  l=3:6.83e-02  l=4:2.34e-02  l=6:2.86e-03  l=8:3.74e-04  l=12:2.13e-05  l=16:0.00e+00  l=24:0.00e+00
+BD2D L=4096: l=1:5.31e-01  l=2:1.99e-01  l=3:6.99e-02  l=4:2.46e-02  l=6:3.22e-03  l=8:4.63e-04  l=12:7.05e-06  l=16:7.36e-07  l=24:0.00e+00
+RAND2D L=4096: l=1:5.31e-01  l=2:7.95e-02  l=3:3.37e-03  l=4:4.19e-05  l=6:0.00e+00  l=8:0.00e+00  l=12:0.00e+00  l=16:0.00e+00  l=24:0.00e+00
+BD3D L=128: l=1:6.96e-01  l=2:1.67e-01  l=3:1.60e-02  l=4:9.90e-04  l=6:0.00e+00  l=8:0.00e+00  l=12:0.00e+00  l=16:0.00e+00  l=24:0.00e+00
+RAND3D L=128: l=1:6.96e-01  l=2:5.52e-02  l=3:7.62e-05  l=4:0.00e+00  l=6:0.00e+00  l=8:0.00e+00  l=12:0.00e+00  l=16:0.00e+00  l=24:0.00e+00
+
+== Local box-counting slope D_box(l) (mean +- SEM), BD2D vs RAND2D at L=4096 ==
+BD2D 1.4:1.228  2.4:1.630  3.5:1.835  4.9:1.946  6.9:1.990  9.8:1.999  13.9:2.000  19.6:2.000  27.7:2.000  39.2:2.000
+RAND2D 1.4:1.027  2.4:1.804  3.5:1.988  4.9:2.000  6.9:2.000  9.8:2.000  13.9:2.000  19.6:2.000  27.7:2.000  39.2:2.000
+== Local sandbox slope D_sandbox(l) ==
+BD2D 4096 1.4:1.429+-0.000  2.4:1.689+-0.000  3.5:1.730+-0.000  4.9:1.830+-0.000  6.9:1.890+-0.000  9.8:1.932+-0.000  13.9:1.961+-0.000  19.6:1.978+-0.000  27.7:1.988+-0.000  39.2:1.993+-0.000  55.4:1.996+-0.000  78.4:1.998+-0.000  110.9:1.999+-0.000  156.8:1.999+-0.000  221.7:1.999+-0.000  313.5:2.000+-0.000  443.4:2.000+-0.000  627.1:2.000+-0.000  886.8:2.000+-0.000
+RAND2D 4096 1.4:1.268+-0.000  2.4:1.677+-0.000  3.5:1.826+-0.000  4.9:1.908+-0.000  6.9:1.953+-0.000  9.8:1.976+-0.000  13.9:1.988+-0.000  19.6:1.994+-0.000  27.7:1.997+-0.000  39.2:1.999+-0.000  55.4:1.999+-0.000  78.4:2.000+-0.000  110.9:2.000+-0.000  156.8:2.000+-0.000  221.7:2.000+-0.000  313.5:2.000+-0.000  443.4:2.000+-0.000  627.1:2.000+-0.000  886.8:2.000+-0.000
+BD3D 128 1.4:1.858+-0.000  2.4:2.538+-0.001  3.5:2.658+-0.001  4.9:2.838+-0.001  6.9:2.920+-0.001  9.8:2.961+-0.001  13.9:2.981+-0.000  19.6:2.991+-0.000  27.7:2.995+-0.000
+RAND3D/Users/sm16/Desktop/MS/Ising/exp24_film_dimension/analyze_and_plot.py:158: RuntimeWarning: Mean of empty slice
+  return np.nanmean(vals), sem(vals)
+ 128 1.4:1.644+-0.001  2.4:2.579+-0.001  3.5:2.839+-0.001  4.9:2.939+-0.000  6.9:2.979+-0.000  9.8:2.992+-0.000  13.9:2.997+-0.000  19.6:2.999+-0.000  27.7:3.000+-0.000
+
+== Pores (empty components fully inside the bulk window), pooled ==
+conn=4 BD2D   L=  256: <s>= 12.38 <s^2>/<s>=  129.2  s*(pooled tail)= 131.1 s*(per-rep)= 131.4+- 7.4  max s=681+-48 (all 1239.0)  extent* y/x=11.7/7.6 mean ext y/x=4.14/2.88  frac empty in edge comps=0.175 (largest edge comp 538, window area 51802)
+conn=4 BD2D   L= 1024: <s>= 13.96 <s^2>/<s>=  177.1  s*(pooled tail)= 209.1 s*(per-rep)= 159.2+- 3.0  max s=1946+-93 (all 2784.0)  extent* y/x=16.8/9.6 mean ext y/x=4.38/3.02  frac empty in edge comps=0.042 (largest edge comp 1122, window area 1021542)
+conn=4 BD2D   L= 4096: <s>= 14.44 <s^2>/<s>=  190.3  s*(pooled tail)= 233.6 s*(per-rep)= 177.9+- 0.9  max s=3245+-111 (all 4153.0)  extent* y/x=17.8/10.0 mean ext y/x=4.45/3.06  frac empty in edge comps=0.011 (largest edge comp 1551, window area 17417011)
+conn=4 RAND2D L=  256: <s>=  8.61 <s^2>/<s>=  108.5  s*(pooled tail)= 121.1 s*(per-rep)= 113.1+- 7.0  max s=591+-33 (all 896.0)  extent* y/x=8.9/8.8 mean ext y/x=2.80/2.80  frac empty in edge comps=0.152 (largest edge comp 502, window area 51802)
+conn=4 RAND2D L= 1024: <s>=  9.75 <s^2>/<s>=  136.9  s*(pooled tail)= 151.9 s*(per-rep)= 124.5+- 2.6  max s=1325+-59 (all 2045.0)  extent* y/x=9.9/10.0 mean ext y/x=2.94/2.94  frac empty in edge comps=0.038 (largest edge comp 813, window area 1021542)
+conn=4 RAND2D L= 4096: <s>= 10.14 <s^2>/<s>=  147.6  s*(pooled tail)= 163.2 s*(per-rep)= 135.5+- 0.7  max s=2002+-82 (all 3117.0)  extent* y/x=10.4/10.4 mean ext y/x=2.98/2.98  frac empty in edge comps=0.009 (largest edge comp 1085, window area 17417011)
+conn=8 BD2D   L=  256: <s>= 20.59 <s^2>/<s>=  233.2  s*(pooled tail)= 233.5 s*(per-rep)= 287.3+-23.0  max s=1034+-66 (all 1800.0)  extent* y/x=20.1/9.3 mean ext y/x=5.94/3.70  frac empty in edge comps=0.277 (largest edge comp 919, window area 51802)
+conn=8 BD2D   L= 1024: <s>= 25.63 <s^2>/<s>=  325.6  s*(pooled tail)= 333.6 s*(per-rep)= 274.9+- 6.5  max s=2652+-136 (all 3923.0)  extent* y/x=23.1/11.7 mean ext y/x=6.69/4.08  frac empty in edge comps=0.065 (largest edge comp 1649, window area 1021542)
+conn=8 BD2D   L= 4096: <s>= 26.94 <s^2>/<s>=  357.3  s*(pooled tail)= 380.3 s*(per-rep)= 314.6+- 1.6  max s=4792+-201 (all 7495.0)  extent* y/x=25.3/12.0 mean ext y/x=6.85/4.16  frac empty in edge comps=0.016 (largest edge comp 2480, window area 17417011)
+conn=8 RAND2D L=  256: <s>=  1.94 <s^2>/<s>=    4.6  s*(pooled tail)=   6.2 s*(per-rep)=   nan+- nan  max s=16+-2 (all 32.0)  extent* y/x=1.6/1.5 mean ext y/x=1.44/1.47  frac empty in edge comps=0.992 (largest edge comp 26972, window area 51802)
+conn=8 RAND2D L= 1024: <s>=  1.88 <s^2>/<s>=    4.2  s*(pooled tail)=   8.4 s*(per-rep)=   5.5+- 0.4  max s=37+-3 (all 57.0)  extent* y/x=1.6/1.7 mean ext y/x=1.44/1.44  frac empty in edge comps=0.993 (largest edge comp 536897, window area 1021542)
+conn=8 RAND2D L= 4096: <s>=  1.87 <s^2>/<s>=    4.1  s*(pooled tail)=   6.5 s*(per-rep)=   5.0+- 0.1  max s=57+-2 (all 74.0)  extent* y/x=1.4/1.4 mean ext y/x=1.43/1.43  frac empty in edge comps=0.993 (largest edge comp 9184252, window area 17417011)
+
+== P(S >= s) at fixed s (4-conn.) -- L-independence of the distribution ==
+BD2D L=256: s=10:2.16e-01  s=30:8.92e-02  s=100:2.39e-02  s=300:3.60e-03  s=1000:5.49e-05
+BD2D L=1024: s=10:2.24e-01  s=30:9.54e-02  s=100:2.77e-02  s=300:5.18e-03  s=1000:2.15e-04
+BD2D L=4096: s=10:2.26e-01  s=30:9.71e-02  s=100:2.91e-02  s=300:5.68e-03  s=1000:2.64e-04
+RAND2D L=256: s=10:1.53e-01  s=30:5.88e-02  s=100:1.46e-02  s=300:1.94e-03  s=1000:0.00e+00
+RAND2D L=1024: s=10:1.61e-01  s=30:6.51e-02  s=100:1.84e-02  s=300:2.98e-03  s=1000:4.03e-05
+RAND2D L=4096: s=10:1.62e-01  s=30:6.69e-02  s=100:1.97e-02  s=300:3.41e-03  s=1000:6.71e-05
+== tail shape (4-conn., pooled): local log-log slope -dlnP/dlns and far-tail exp scale ==
+BD2D L=1024: log-log slopes 100-300:1.52  300-1000:2.64  1000-2000:4.51   far-tail s* (P in [3e-7,1e-4]) = 386 over s in [1227,2784]
+BD2D L=4096: log-log slopes 100-300:1.49  300-1000:2.55  1000-2000:4.38  2000-4000:6.33   far-tail s* (P in [3e-7,1e-4]) = 407 over s in [1305,3905]
+RAND2D L=1024: log-log slopes 100-300:1.66  300-1000:3.57  1000-2000:5.43   far-tail s* (P in [3e-7,1e-4]) = 222 over s in [859,2045]
+RAND2D L=4096: log-log slopes 100-300:1.60  300-1000:3.26  1000-2000:7.24   far-tail s* (P in [3e-7,1e-4]) = 203 over s in [924,2107]
+== largest interior pore extent (mean over replicas, 4-conn.) ==
+BD2D {256: 72.6, 1024: 155.8, 4096: 227.4}
+RAND2D {256: 58.5, 1024: 99.6, 4096: 135.0}
+
+Done. figures in /Users/sm16/Desktop/MS/Ising/exp24_film_dimension/figures

@@ -1,0 +1,7 @@
+[1/6] L=128 giant=0.960 m(t_end)=+0.996 +0.978 +0.957 +0.855 +0.496 +0.227 elapsed=23s
+[2/6] L=128 giant=0.992 m(t_end)=+0.997 +0.981 +0.949 +0.924 +0.589 +0.255 elapsed=46s
+[3/6] L=128 giant=0.997 m(t_end)=+0.991 +0.968 +0.898 +0.870 +0.752 -0.022 elapsed=69s
+[4/6] L=128 giant=0.987 m(t_end)=+0.990 +0.979 +0.898 +0.866 +0.743 +0.389 elapsed=91s
+[5/6] L=128 giant=0.998 m(t_end)=+0.995 +0.983 +0.921 +0.871 +0.687 +0.240 elapsed=114s
+[6/6] L=128 giant=0.994 m(t_end)=+0.993 +0.953 +0.931 +0.920 +0.508 +0.102 elapsed=137s
+Done. relaxation probe written to data/relaxation_probe.npz in 137s

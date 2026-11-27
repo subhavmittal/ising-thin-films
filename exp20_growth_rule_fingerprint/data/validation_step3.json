@@ -1,0 +1,295 @@
+{
+  "V9": {
+    "cases": {
+      "BD theta=0.8": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      },
+      "BD theta=1.6": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      },
+      "BD theta=3.0": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      },
+      "BDSTICK 0.2 theta=0.8": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      },
+      "BDSTICK 0.2 theta=1.6": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      },
+      "BDSTICK 0.2 theta=3.0": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      },
+      "MIX 0.5 theta=0.8": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      },
+      "MIX 0.5 theta=1.6": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      },
+      "MIX 0.5 theta=3.0": {
+        "G": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": true
+        },
+        "CSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": true,
+          "h_ok": null
+        },
+        "LSH": {
+          "N_ok": true,
+          "ny_ok": true,
+          "columns_same": false,
+          "h_ok": null
+        },
+        "PASS": true
+      }
+    },
+    "PASS": true
+  },
+  "V10": {
+    "cases": [
+      {
+        "rule": "BD",
+        "L": 64,
+        "theta": 1.58,
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "identical": true
+      },
+      {
+        "rule": "BDSTICK 0.5",
+        "L": 128,
+        "theta": 1.075,
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "identical": true
+      },
+      {
+        "rule": "MIX 0.5",
+        "L": 64,
+        "theta": 1.07,
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "identical": true
+      },
+      {
+        "rule": "BDSTICK 0.2",
+        "L": 128,
+        "theta": 0.8,
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "identical": true
+      }
+    ],
+    "PASS": true
+  },
+  "V11": {
+    "cases": {
+      "theta=1.28": {
+        "P CSH vs G": {
+          "G": 0.6228715938154772,
+          "shuffled": 0.6271169424016113,
+          "z": 0.38463444429155874
+        },
+        "P LSH vs G": {
+          "G": 0.6228715938154772,
+          "shuffled": 0.6295149064026795,
+          "z": 0.6066925592419361
+        },
+        "S_prime CSH vs G": {
+          "G": 233.27522718918917,
+          "shuffled": 216.01092016494354,
+          "z": -0.5474763086960911
+        },
+        "S_prime LSH vs G": {
+          "G": 233.27522718918917,
+          "shuffled": 223.6686870861523,
+          "z": -0.30193609423885787
+        }
+      },
+      "theta=1.45": {
+        "P CSH vs G": {
+          "G": 0.9325361584921082,
+          "shuffled": 0.9322004629021027,
+          "z": -0.7468485646349288
+        },
+        "P LSH vs G": {
+          "G": 0.9325361584921082,
+          "shuffled": 0.9325883052768521,
+          "z": 0.12224172630164111
+        },
+        "S_prime CSH vs G": {
+          "G": 0.44385323420773126,
+          "shuffled": 0.44639876164399245,
+          "z": 0.11057763970930065
+        },
+        "S_prime LSH vs G": {
+          "G": 0.44385323420773126,
+          "shuffled": 0.428931664059812,
+          "z": -0.7290721025308874
+        }
+      }
+    },
+    "max_abs_z": 0.7468485646349288,
+    "PASS": true
+  }
+}

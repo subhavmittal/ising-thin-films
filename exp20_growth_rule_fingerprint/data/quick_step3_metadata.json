@@ -1,0 +1,106 @@
+{
+  "MASTER_SEED": 20261106,
+  "rules": [
+    [
+      "BD",
+      "BD",
+      null
+    ],
+    [
+      "BDSTICK 0.5",
+      "BDSTICK",
+      0.5
+    ],
+    [
+      "BDSTICK 0.2",
+      "BDSTICK",
+      0.2
+    ],
+    [
+      "MIX 0.5",
+      "MIX",
+      0.5
+    ]
+  ],
+  "variants": [
+    "G",
+    "CSH",
+    "LSH"
+  ],
+  "ranges": {
+    "BD": [
+      1.2,
+      2.0,
+      4.0
+    ],
+    "BDSTICK 0.5": [
+      0.8,
+      1.6,
+      2.0
+    ],
+    "BDSTICK 0.2": [
+      0.7,
+      1.3,
+      1.6
+    ],
+    "MIX 0.5": [
+      0.8,
+      1.5,
+      1.8
+    ]
+  },
+  "Ls": [
+    32,
+    64
+  ],
+  "nrep": 2,
+  "fine": 0.2,
+  "coarse": 0.5,
+  "grids": {
+    "BD": [
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0
+    ],
+    "BDSTICK 0.5": [
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.6
+    ],
+    "BDSTICK 0.2": [
+      0.7,
+      0.9,
+      1.1,
+      1.3
+    ],
+    "MIX 0.5": [
+      0.8,
+      1.0,
+      1.2,
+      1.4
+    ]
+  },
+  "fields": [
+    "N",
+    "mean_height",
+    "max_height",
+    "density",
+    "porosity",
+    "P",
+    "S_prime",
+    "sum_s2_over_N",
+    "clusters_per_site",
+    "s2_over_s1"
+  ],
+  "N_BINS": 40,
+  "seed_order": "SeedSequence(MASTER_SEED).spawn(n_units*nrep), one child per film in unit order; grown film rng = default_rng(child); shuffle rng = default_rng(child.spawn(1)[0])",
+  "bond_graph": "NN, lateral periodic, height open, substrate non-magnetic"
+}

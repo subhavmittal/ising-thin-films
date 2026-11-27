@@ -1,0 +1,3 @@
+T=1.2Tc  SW equilibrium <|m|> (L=128, 3 geometries): 0.3417 0.2091 0.2761
+T=1.5Tc  SW equilibrium <|m|> (L=128, 3 geometries): 0.1265 0.1006 0.1077
+Done. data/sw_equilibrium_check.json

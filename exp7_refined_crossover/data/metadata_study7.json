@@ -1,0 +1,48 @@
+{
+  "J": 1.0,
+  "K": 1.0,
+  "R_VALUES": [
+    0.2,
+    0.3,
+    0.5
+  ],
+  "L_VALUES": [
+    128,
+    256,
+    512
+  ],
+  "T_VALUES": [
+    0.02,
+    0.04,
+    0.07,
+    0.11,
+    0.16,
+    0.2,
+    0.4,
+    0.6000000000000001,
+    0.8,
+    1.0,
+    1.2000000000000002,
+    1.4,
+    1.6,
+    1.8000000000000003,
+    2.0,
+    2.2,
+    2.4,
+    2.6,
+    2.8000000000000003,
+    3.0
+  ],
+  "N_REPLICAS": 30,
+  "EQ_SWEEPS": 300,
+  "MEASURE_SWEEPS": 1000,
+  "MASTER_SEED": 20260812,
+  "purpose": "Experiment 7: refined crossover-length study. L limited to 128/256/512 (exp6 showed L<=64 uninformative), 30 replicas throughout (exp6 showed 5 replicas cannot resolve small interior peaks against quenched-disorder noise), r=0.2,0.3,0.5 run fresh; r=0.125 reused unchanged from exp6's replica_check_r0125[_L512].py (same T grid, same convention).",
+  "boundary_conditions": "periodic (lateral), open (height)",
+  "interactions": "NNN (8-neighbor, king-move)",
+  "deposition": "ballistic, multilayer (n_layers = round(r*L)), same rule as exp5/exp6",
+  "update_rule": "Swendsen-Wang (Fortuin-Kasteleyn cluster), same as exp5/exp6",
+  "replica_convention": "each replica = independent deposition geometry, measured across all T",
+  "aspect_ratio_definition": "r = n_layers / L; actual_height measured post-hoc per geometry",
+  "parallelization": "process pool over (r,L,replica) units; identical math to serial, just faster wall-clock; units submitted largest-N first to keep all workers busy until the end"
+}
